@@ -159,7 +159,7 @@ Which three records make an agent action most reproducible during an audit?
 
 **Correct Answer:** B, D, E
 
-Model identity, tool execution details, and retrieval provenance explain what inputs and operations produced an outcome. UI details do not reproduce the agent decision path.
+Model identity, tool execution details, and retrieval provenance explain what inputs and operations produced an outcome.
 
 [Foundry agent tracing](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup)
 </details>
@@ -312,7 +312,7 @@ Which three practices most directly improve the grounding of a RAG answer?
 
 **Correct Answer:** A, B, C
 
-Useful chunks, relevant evidence with provenance, and an explicit evidence-only/abstain policy improve grounding. Scores without passages give the model nothing to ground on.
+Useful chunks, relevant evidence with provenance, and an explicit evidence-only/abstain policy improve grounding.
 
 [Azure AI Search vector search overview](https://learn.microsoft.com/en-us/azure/search/vector-search-overview)
 </details>
@@ -462,7 +462,7 @@ An assistant must remember messages only within the current support session. Wha
 
 **Correct Answer:** A
 
-A conversation maintains state across turns for one session. Cross-user global prompts would mix data, while deployments and masks do not store dialog context.
+A conversation maintains state across turns for one session. Histories or stores shared across users would mix their data.
 
 [Foundry Agent Service runtime components](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components)
 </details>
@@ -508,7 +508,7 @@ Which three changes can reduce inference cost without removing required function
 
 **Correct Answer:** A, B, C
 
-Right-sizing models, reducing unnecessary tokens, and measuring usage lower cost while preserving behavior. Duplicating calls and maximum outputs increase spend.
+Right-sizing models, reducing unnecessary tokens, and measuring usage lower cost while preserving behavior.
 
 [Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure)
 </details>
@@ -727,7 +727,7 @@ Which three outputs can a generative text-analysis flow produce directly from cu
 
 **Correct Answer:** A, C, D
 
-Generative prompting and Foundry Tools can extract entities and topics, summarize, and create structured outputs. Infrastructure capacity and physical image properties are not text-analysis results.
+Generative prompting and Foundry Tools can extract entities and topics, summarize, and create structured outputs.
 
 [Azure Language in Foundry Tools](https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview)
 </details>
@@ -1000,7 +1000,7 @@ An operations analyst only needs to view available Azure OpenAI quota across a s
 
 **Correct Answer:** C
 
-Cognitive Services Usages Reader is the minimum role recommended for viewing quota usage across a subscription. Broader management roles grant unnecessary permissions, and the Search role is unrelated.
+Cognitive Services Usages Reader is the minimum role recommended for viewing quota usage across a subscription. Broader management roles grant unnecessary permissions.
 
 [Foundry model quota management](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota)
 </details>
@@ -1023,7 +1023,7 @@ Which four release controls best reduce risk when promoting a new prompt, model 
 
 **Correct Answer:** B, C, E, F
 
-Versioned artifacts, automated evaluations, staged exposure, and rollback create a controlled release process. Unrecorded notebook changes and disabled telemetry remove reproducibility and early warning signals.
+Versioned artifacts, automated evaluations, staged exposure, and rollback create a controlled release process.
 
 [Cloud evaluation with the Microsoft Foundry SDK](https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation)
 </details>
@@ -1110,7 +1110,7 @@ A valid OpenAPI 3.1 document fails when registered as a Foundry agent tool becau
 
 **Correct Answer:** B
 
-Foundry OpenAPI tools require each callable function to have an operationId, which gives the operation a usable tool identity. The API can use supported authentication methods and does not embed the agent prompt.
+Foundry OpenAPI tools require each callable function to have an operationId, which gives the operation a usable tool identity.
 
 [OpenAPI tools for Foundry agents](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi)
 </details>
@@ -1290,7 +1290,7 @@ Which four data elements are most useful for diagnosing latency and cost regress
 
 **Correct Answer:** A, B, E, F
 
-Correlated component traces, token accounting, timing and errors, and version metadata let engineers compare releases and isolate regressions. Final answer length alone cannot attribute cost or latency.
+Correlated component traces, token accounting, timing and errors, and version metadata let engineers compare releases and isolate regressions.
 
 [Foundry agent tracing](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup)
 </details>
@@ -1354,7 +1354,7 @@ Which three capabilities are supported by current GPT-image series workflows in 
 
 **Correct Answer:** B, D, E
 
-Current GPT-image models accept multimodal input, support editing and inpainting controls such as masks, and return base64 image data. Safety filtering still applies, and an image generator is not a search index.
+Current GPT-image models accept multimodal input, support editing and inpainting controls such as masks, and return base64 image data. Safety filtering still applies.
 
 [Azure OpenAI image generation models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e)
 </details>
@@ -1678,9 +1678,9 @@ Foundry Agent Consumer grants endpoint interaction without development permissio
 A Python application successfully obtains a Microsoft Entra token for https://ai.azure.com/.default, but a Foundry request returns HTTP 403. What should the team check first?
 
 - **A.** Whether the calling principal has the required RBAC role at the resource or project scope
-- **B.** Whether the principal has Reader at the project scope but no Foundry data-plane role
+- **B.** Whether the model deployment has enough tokens-per-minute quota
 - **C.** Whether the same token should instead use the Azure Resource Manager audience for the project request
-- **D.** Whether the principal has Search Index Data Reader only on the connected search service
+- **D.** Whether the prompt exceeds the model's context window
 
 <details>
 <summary>Solution</summary>
@@ -2044,7 +2044,7 @@ A 1024 × 1024 source PNG will be edited with a mask. Which mask meets the docum
 
 - **A.** A 512 × 512 mask with the same aspect ratio, relying on the service to scale it to the source image
 - **B.** A mask with the same 1024 × 1024 dimensions as the source image
-- **C.** A 1024 × 1024 mask whose selected pixels identify the area that must remain unchanged
+- **C.** A 2048 × 2048 mask with the same aspect ratio, so that edges are defined more precisely
 - **D.** A 1024 × 768 mask that covers only the visible foreground portion of the square source image
 
 <details>
@@ -2054,7 +2054,7 @@ A 1024 × 1024 source PNG will be edited with a mask. Which mask meets the docum
 
 **Correct Answer:** B
 
-The image-editing guidance requires the mask to have the same dimensions as the input image. This keeps the editable pixels spatially aligned with the source; a vector or unrelated text description is not an image mask.
+The image-editing guidance requires the mask to have the same dimensions as the input image. This keeps the editable pixels spatially aligned with the source.
 
 [Azure OpenAI image generation models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e)
 </details>
@@ -2197,7 +2197,7 @@ A workload extracts vendor, invoice number, dates, totals, and line items from c
 
 **Correct Answer:** C
 
-Document Intelligence provides a prebuilt invoice model for standard invoice fields and line items. Starting with that specialized model is more direct than applying a video, speech, or image-generation capability to structured business documents.
+Document Intelligence provides a prebuilt invoice model for standard invoice fields and line items. Starting with that specialized model is more direct than training a custom model or defining a custom analyzer.
 
 [Choose a document-processing Foundry Tool](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool)
 </details>
@@ -2207,7 +2207,7 @@ Document Intelligence provides a prebuilt invoice model for standard invoice fie
 An intake package can include free-form letters, photographs, recorded interviews, and highly varied PDFs. The team wants inferred fields described in natural language without first labeling training data. What should it configure?
 
 - **A.** A routing pipeline of prebuilt document models, OCR, and Speech with application-written rules for all inferred fields
-- **B.** A custom Content Understanding analyzer with a field schema
+- **B.** Custom Content Understanding analyzers with a field schema
 - **C.** A composed Document Intelligence model containing one labeled extraction model for every incoming modality
 - **D.** A Document Intelligence custom neural model trained separately for letters, photographs, recordings, and PDFs
 
@@ -2218,7 +2218,7 @@ An intake package can include free-form letters, photographs, recorded interview
 
 **Correct Answer:** B
 
-Content Understanding custom analyzers support documents, images, audio, and video and can infer schema-described fields from unstructured content without labeled training examples. A single structured-document prebuilt cannot cover the multimodal package.
+Content Understanding custom analyzers support documents, images, audio, and video and can infer schema-described fields from unstructured content without labeled training examples. A single structured-document prebuilt cannot cover the multimodal package. Each custom analyzer builds on a base analyzer for one content type: document, image, audio, or video.
 
 [Choose a document-processing Foundry Tool](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool)
 </details>
@@ -2408,7 +2408,7 @@ A company has labeled examples of a structured application form across several v
 
 **Correct Answer:** B
 
-A Document Intelligence custom neural model is designed for custom extraction from labeled structured or semi-structured documents with layout variation. The training build mode is neural; unrelated media and ranking services do not train field extraction.
+A Document Intelligence custom neural model is designed for custom extraction from labeled structured or semi-structured documents with layout variation. The training build mode is neural.
 
 [Train a custom neural Document Intelligence model](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/custom-neural?view=doc-intel-4.0.0)
 </details>
@@ -3494,7 +3494,7 @@ A Foundry workflow saved a user response as a local variable named Var01. Which 
 
 **Correct Answer:** B
 
-Foundry workflow Power Fx expressions prefix local variables with Local., and Upper transforms a string to uppercase. System. is reserved for documented system variables rather than saved local values.
+Foundry workflow Power Fx expressions prefix local variables with Local., and Upper transforms a string to uppercase. System. is reserved for documented system variables rather than saved local values. Foundry retired visual workflows on December 1, 2026; YAML workflow definitions still run when deployed as hosted agents.
 
 [Foundry workflows (preview)](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow)
 </details>
@@ -3649,13 +3649,11 @@ Complete the agent configuration so file search can retrieve from the prepared v
 ```json
 {
   "tools": [
-    { "type": "[1]" }
-  ],
-  "tool_resources": {
-    "file_search": {
+    {
+      "type": "[1]",
       "vector_store_ids": ["[2]"]
     }
-  }
+  ]
 }
 ```
 
@@ -3678,7 +3676,7 @@ Complete the agent configuration so file search can retrieve from the prepared v
 
 **Correct Answer:** 1-A, 2-B
 
-The agent must declare the file_search tool and attach a vector-store ID through its file-search resources. A file ID or conversation ID does not identify the indexed retrieval collection.
+The agent must declare the file_search tool and attach a vector-store ID through vector_store_ids. A file ID or conversation ID does not identify the indexed retrieval collection.
 
 [File search tool for agents](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search)
 </details>
@@ -4131,7 +4129,7 @@ An intake package can contain free-form PDFs, photographs, audio, and video, and
 
 - **A.** A fixed-layout Document Intelligence custom template model for every media type
 - **B.** Azure AI Search semantic ranking without an ingestion pipeline
-- **C.** Content Understanding with a schema-based multimodal analyzer
+- **C.** Content Understanding with schema-based analyzers
 - **D.** Translator document translation without an extraction schema
 
 <details>
@@ -4141,7 +4139,7 @@ An intake package can contain free-form PDFs, photographs, audio, and video, and
 
 **Correct Answer:** C
 
-Content Understanding analyzers are designed for schema-based extraction across documents, images, audio, and video. Document Intelligence remains strong for supported document-centric and stable-layout workloads but is not a universal multimedia parser.
+Content Understanding analyzers are designed for schema-based extraction across documents, images, audio, and video. Document Intelligence remains strong for supported document-centric and stable-layout workloads but is not a universal multimedia parser. Each custom analyzer builds on a base analyzer for one content type: document, image, audio, or video.
 
 [Content Understanding analyzer reference](https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference)
 </details>
@@ -7115,7 +7113,7 @@ Content-Type: application/json
   "locale": "en-US",
   "[2]": ["https://storage.example/calls/claim-2048.wav"],
   "properties": {
-    "[3]": true,
+    "[3]": { "enabled": true },
     "wordLevelTimestampsEnabled": true,
     "timeToLiveHours": 48
   }
@@ -7124,7 +7122,7 @@ Content-Type: application/json
 
 **[1]** Batch API version
 
-- **A.** `2024-11-15`
+- **A.** `2019-05-01`
 - **B.** `v3.2`
 - **C.** `2025-10-15`
 
@@ -7137,8 +7135,8 @@ Content-Type: application/json
 **[3]** Speaker separation property
 
 - **A.** `profanityFilterMode`
-- **B.** `channelsEnabled`
-- **C.** `diarizationEnabled`
+- **B.** `channels`
+- **C.** `diarization`
 
 <details>
 <summary>Solution</summary>
@@ -7147,7 +7145,7 @@ Content-Type: application/json
 
 **Correct Answer:** 1-C, 2-B, 3-C
 
-Speech batch transcription accepts stored audio through contentUrls. The 2025-10-15 submit operation creates an asynchronous job, diarizationEnabled requests speaker separation, and timeToLiveHours controls completed-job retention.
+Speech batch transcription accepts stored audio through contentUrls. The 2025-10-15 submit operation creates an asynchronous job, the diarization object with enabled set to true requests speaker separation, and timeToLiveHours controls completed-job retention.
 
 [Azure Speech batch transcription](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription)
 </details>
@@ -7219,7 +7217,7 @@ Which deployment option best meets Contoso's EU processing and predictable-laten
 
 - **A.** Global Provisioned with reserved capacity that can process requests outside the EU data zone
 - **B.** Data Zone Provisioned with capacity sized for the workload
-- **C.** Regional Provisioned in one EU region without the required EU data-zone deployment scope
+- **C.** Regional Standard in one EU region with pay-per-token capacity
 - **D.** Data Zone Standard with pay-per-token capacity and dynamic quota enabled
 
 <details>
@@ -7316,7 +7314,7 @@ Which four search capabilities should Contoso combine for manual retrieval?
 
 **Correct Answer:** A, B, C, D
 
-Hybrid retrieval combines keyword and vector result lists, filters constrain results to the correct equipment and revision, and semantic ranking improves relevance. Random retrieval and discarded metadata undermine grounding.
+Hybrid retrieval combines keyword and vector result lists, filters constrain results to the correct equipment and revision, and semantic ranking improves relevance.
 
 [Azure AI Search hybrid ranking](https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking)
 </details>
@@ -7964,7 +7962,7 @@ Complete the compatible output settings for a generated product cutout with tran
 
 ```json
 {
-  "model": "gpt-image-1",
+  "model": "image-deployment",
   "prompt": "Approved red touring bicycle, isolated product cutout",
   "background": "[1]",
   "output_format": "[2]"

@@ -889,9 +889,9 @@
         "text": "A Python application successfully obtains a Microsoft Entra token for https://ai.azure.com/.default, but a Foundry request returns HTTP 403. What should the team check first?",
         "options": [
             "A. Whether the calling principal has the required RBAC role at the resource or project scope",
-            "B. Whether the principal has Reader at the project scope but no Foundry data-plane role",
+            "B. Whether the model deployment has enough tokens-per-minute quota",
             "C. Whether the same token should instead use the Azure Resource Manager audience for the project request",
-            "D. Whether the principal has Search Index Data Reader only on the connected search service"
+            "D. Whether the prompt exceeds the model's context window"
         ]
     },
     {
@@ -1090,7 +1090,7 @@
         "options": [
             "A. A 512 \u00d7 512 mask with the same aspect ratio, relying on the service to scale it to the source image",
             "B. A mask with the same 1024 \u00d7 1024 dimensions as the source image",
-            "C. A 1024 \u00d7 1024 mask whose selected pixels identify the area that must remain unchanged",
+            "C. A 2048 \u00d7 2048 mask with the same aspect ratio, so that edges are defined more precisely",
             "D. A 1024 \u00d7 768 mask that covers only the visible foreground portion of the square source image"
         ]
     },
@@ -1176,7 +1176,7 @@
         "text": "An intake package can include free-form letters, photographs, recorded interviews, and highly varied PDFs. The team wants inferred fields described in natural language without first labeling training data. What should it configure?",
         "options": [
             "A. A routing pipeline of prebuilt document models, OCR, and Speech with application-written rules for all inferred fields",
-            "B. A custom Content Understanding analyzer with a field schema",
+            "B. Custom Content Understanding analyzers with a field schema",
             "C. A composed Document Intelligence model containing one labeled extraction model for every incoming modality",
             "D. A Document Intelligence custom neural model trained separately for letters, photographs, recordings, and PDFs"
         ]
@@ -1997,7 +1997,7 @@
     {
         "id": "142",
         "type": "fill-in",
-        "text": "Complete the agent configuration so file search can retrieve from the prepared vector store.\n\n```json\n{\n  \"tools\": [\n    { \"type\": \"[1]\" }\n  ],\n  \"tool_resources\": {\n    \"file_search\": {\n      \"vector_store_ids\": [\"[2]\"]\n    }\n  }\n}\n```",
+        "text": "Complete the agent configuration so file search can retrieve from the prepared vector store.\n\n```json\n{\n  \"tools\": [\n    {\n      \"type\": \"[1]\",\n      \"vector_store_ids\": [\"[2]\"]\n    }\n  ]\n}\n```",
         "blanks": [
             {
                 "label": "Tool type",
@@ -2258,7 +2258,7 @@
         "options": [
             "A. A fixed-layout Document Intelligence custom template model for every media type",
             "B. Azure AI Search semantic ranking without an ingestion pipeline",
-            "C. Content Understanding with a schema-based multimodal analyzer",
+            "C. Content Understanding with schema-based analyzers",
             "D. Translator document translation without an extraction schema"
         ]
     },
@@ -3600,12 +3600,12 @@
     {
         "id": "280",
         "type": "fill-in",
-        "text": "Fabrikam's recordings are already in Blob Storage and must be transcribed asynchronously with speaker separation. Complete the batch transcription request.\n\n```http\nPOST {speech-endpoint}/speechtotext/transcriptions:submit?api-version=[1]\nOcp-Apim-Subscription-Key: {speech-key}\nContent-Type: application/json\n\n{\n  \"displayName\": \"Nightly claims archive\",\n  \"locale\": \"en-US\",\n  \"[2]\": [\"https://storage.example/calls/claim-2048.wav\"],\n  \"properties\": {\n    \"[3]\": true,\n    \"wordLevelTimestampsEnabled\": true,\n    \"timeToLiveHours\": 48\n  }\n}\n```",
+        "text": "Fabrikam's recordings are already in Blob Storage and must be transcribed asynchronously with speaker separation. Complete the batch transcription request.\n\n```http\nPOST {speech-endpoint}/speechtotext/transcriptions:submit?api-version=[1]\nOcp-Apim-Subscription-Key: {speech-key}\nContent-Type: application/json\n\n{\n  \"displayName\": \"Nightly claims archive\",\n  \"locale\": \"en-US\",\n  \"[2]\": [\"https://storage.example/calls/claim-2048.wav\"],\n  \"properties\": {\n    \"[3]\": { \"enabled\": true },\n    \"wordLevelTimestampsEnabled\": true,\n    \"timeToLiveHours\": 48\n  }\n}\n```",
         "blanks": [
             {
                 "label": "Batch API version",
                 "options": [
-                    "A. 2024-11-15",
+                    "A. 2019-05-01",
                     "B. v3.2",
                     "C. 2025-10-15"
                 ]
@@ -3622,8 +3622,8 @@
                 "label": "Speaker separation property",
                 "options": [
                     "A. profanityFilterMode",
-                    "B. channelsEnabled",
-                    "C. diarizationEnabled"
+                    "B. channels",
+                    "C. diarization"
                 ]
             }
         ],
@@ -3646,7 +3646,7 @@
         "options": [
             "A. Global Provisioned with reserved capacity that can process requests outside the EU data zone",
             "B. Data Zone Provisioned with capacity sized for the workload",
-            "C. Regional Provisioned in one EU region without the required EU data-zone deployment scope",
+            "C. Regional Standard in one EU region with pay-per-token capacity",
             "D. Data Zone Standard with pay-per-token capacity and dynamic quota enabled"
         ],
         "context": "**Overview**\n\nContoso technicians service industrial pumps, compressors, and control systems across Europe. They often work in noisy locations with limited access to a laptop and need a voice-enabled assistant that can retrieve manuals, interpret equipment photographs, and prepare work orders.\n\nThe assistant is hosted in Microsoft Foundry and is accessed from a mobile application. It retrieves approved manuals from Azure AI Search and uses an internal REST API to create or update work orders after the technician confirms the proposed action.\n\nThe initial release covers four equipment families and four spoken languages. Contoso expects the knowledge base and model deployments to be reused by additional regional projects, while project data and technician conversations remain isolated.\n\n**Search and tools**\n\nManuals contain exact error codes, diagrams, part identifiers, revision dates, and equipment-family metadata. Some codes contain punctuation that must remain intact for exact lookup, while conceptual questions require lexical and vector retrieval over explanatory text.\n\nThe search index stores human-readable chunks and corresponding vectors. Equipment family, revision status, language, and effective date are filterable. Search results must exclude obsolete manuals and favor the latest approved revision for the technician's selected equipment.\n\nThe work-order API publishes an OpenAPI 3.1 document. Each operation has a unique operationId, a bounded JSON schema, and Microsoft Entra authentication. Create and reschedule operations can change production systems and therefore require confirmation.\n\nThe Foundry project uses connections for Search and the work-order API. Connections should be centrally manageable where reuse is required, but developers should receive access only to the project and resources needed for their regional workload.\n\n**Interaction**\n\nTechnicians speak English, French, German, and Italian. They need interim transcripts during live conversations and translated text when a manual is available only in another supported language. The application must preserve technical codes without translating them.\n\nThe mobile client sends audio continuously and displays partial recognition results before the final utterance. Historical recordings are not part of the interactive path and can use a separate asynchronous transcription workflow when required.\n\nWhen a technician uploads a control-panel photograph, the answer must be based only on visible indicators, labels, and grounded manual evidence. If the image is blurred or omits a required component, the assistant must ask for another photograph instead of guessing.\n\nThe agent keeps conversation state for the active maintenance session. Tool outputs and retrieved evidence are associated with that session, and a new technician or work order must not inherit the previous session's private context.\n\nBefore a state-changing tool call, the application presents the equipment identifier, proposed operation, and arguments for confirmation. Read-only diagnostic lookups do not require the same approval step but still appear in the trace.\n\n**Operations**\n\nInference must remain in the EU data zone. Workload volume is steady during weekday shifts, and interactive latency must be predictable. Contoso is willing to reserve capacity if that is more appropriate than relying on variable shared throughput.\n\nThe operations team needs traces that separate speech recognition, retrieval, generation, and work-order tool latency. It also monitors token usage, failed tool calls, throttling, retrieval relevance, and the proportion of sessions escalated for insufficient evidence.\n\nThe production application uses managed identity and keyless credentials. A valid token with insufficient scope should be diagnosed as an authorization problem, while throttling should use bounded retries with exponential backoff rather than immediate repeated requests. Support runbooks distinguish malformed endpoints, unknown deployment names, expired or wrongly scoped tokens, network name-resolution failures, invalid tool payloads, and service throttling. Every retry preserves the correlation and idempotency identifiers. A canary evaluation set covers noisy speech, punctuation-heavy error codes, blurred photographs, obsolete manuals, and rejected work-order confirmations before a regional project receives a new workflow version."
@@ -4001,7 +4001,7 @@
     {
         "id": "308",
         "type": "fill-in",
-        "text": "Complete the compatible output settings for a generated product cutout with transparency.\n\n```json\n{\n  \"model\": \"gpt-image-1\",\n  \"prompt\": \"Approved red touring bicycle, isolated product cutout\",\n  \"background\": \"[1]\",\n  \"output_format\": \"[2]\"\n}\n```",
+        "text": "Complete the compatible output settings for a generated product cutout with transparency.\n\n```json\n{\n  \"model\": \"image-deployment\",\n  \"prompt\": \"Approved red touring bicycle, isolated product cutout\",\n  \"background\": \"[1]\",\n  \"output_format\": \"[2]\"\n}\n```",
         "blanks": [
             {
                 "label": "Background mode",

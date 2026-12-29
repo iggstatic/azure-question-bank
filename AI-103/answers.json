@@ -44,7 +44,7 @@
     {
         "id": "7",
         "answer": "B, D, E",
-        "explanation": "Model identity, tool execution details, and retrieval provenance explain what inputs and operations produced an outcome. UI details do not reproduce the agent decision path.",
+        "explanation": "Model identity, tool execution details, and retrieval provenance explain what inputs and operations produced an outcome.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
     },
@@ -93,7 +93,7 @@
     {
         "id": "14",
         "answer": "A, B, C",
-        "explanation": "Useful chunks, relevant evidence with provenance, and an explicit evidence-only/abstain policy improve grounding. Scores without passages give the model nothing to ground on.",
+        "explanation": "Useful chunks, relevant evidence with provenance, and an explicit evidence-only/abstain policy improve grounding.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
     },
@@ -142,7 +142,7 @@
     {
         "id": "21",
         "answer": "A",
-        "explanation": "A conversation maintains state across turns for one session. Cross-user global prompts would mix data, while deployments and masks do not store dialog context.",
+        "explanation": "A conversation maintains state across turns for one session. Histories or stores shared across users would mix their data.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
     },
@@ -156,7 +156,7 @@
     {
         "id": "23",
         "answer": "A, B, C",
-        "explanation": "Right-sizing models, reducing unnecessary tokens, and measuring usage lower cost while preserving behavior. Duplicating calls and maximum outputs increase spend.",
+        "explanation": "Right-sizing models, reducing unnecessary tokens, and measuring usage lower cost while preserving behavior.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
     },
@@ -226,7 +226,7 @@
     {
         "id": "33",
         "answer": "A, C, D",
-        "explanation": "Generative prompting and Foundry Tools can extract entities and topics, summarize, and create structured outputs. Infrastructure capacity and physical image properties are not text-analysis results.",
+        "explanation": "Generative prompting and Foundry Tools can extract entities and topics, summarize, and create structured outputs.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
     },
@@ -310,14 +310,14 @@
     {
         "id": "45",
         "answer": "C",
-        "explanation": "Cognitive Services Usages Reader is the minimum role recommended for viewing quota usage across a subscription. Broader management roles grant unnecessary permissions, and the Search role is unrelated.",
+        "explanation": "Cognitive Services Usages Reader is the minimum role recommended for viewing quota usage across a subscription. Broader management roles grant unnecessary permissions.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota"
     },
     {
         "id": "46",
         "answer": "B, C, E, F",
-        "explanation": "Versioned artifacts, automated evaluations, staged exposure, and rollback create a controlled release process. Unrecorded notebook changes and disabled telemetry remove reproducibility and early warning signals.",
+        "explanation": "Versioned artifacts, automated evaluations, staged exposure, and rollback create a controlled release process.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation"
     },
@@ -345,7 +345,7 @@
     {
         "id": "50",
         "answer": "B",
-        "explanation": "Foundry OpenAPI tools require each callable function to have an operationId, which gives the operation a usable tool identity. The API can use supported authentication methods and does not embed the agent prompt.",
+        "explanation": "Foundry OpenAPI tools require each callable function to have an operationId, which gives the operation a usable tool identity.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
     },
@@ -401,7 +401,7 @@
     {
         "id": "58",
         "answer": "A, B, E, F",
-        "explanation": "Correlated component traces, token accounting, timing and errors, and version metadata let engineers compare releases and isolate regressions. Final answer length alone cannot attribute cost or latency.",
+        "explanation": "Correlated component traces, token accounting, timing and errors, and version metadata let engineers compare releases and isolate regressions.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
     },
@@ -422,7 +422,7 @@
     {
         "id": "61",
         "answer": "B, D, E",
-        "explanation": "Current GPT-image models accept multimodal input, support editing and inpainting controls such as masks, and return base64 image data. Safety filtering still applies, and an image generator is not a search index.",
+        "explanation": "Current GPT-image models accept multimodal input, support editing and inpainting controls such as masks, and return base64 image data. Safety filtering still applies.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
     },
@@ -611,7 +611,7 @@
     {
         "id": "88",
         "answer": "B",
-        "explanation": "The image-editing guidance requires the mask to have the same dimensions as the input image. This keeps the editable pixels spatially aligned with the source; a vector or unrelated text description is not an image mask.",
+        "explanation": "The image-editing guidance requires the mask to have the same dimensions as the input image. This keeps the editable pixels spatially aligned with the source.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
     },
@@ -653,14 +653,14 @@
     {
         "id": "94",
         "answer": "C",
-        "explanation": "Document Intelligence provides a prebuilt invoice model for standard invoice fields and line items. Starting with that specialized model is more direct than applying a video, speech, or image-generation capability to structured business documents.",
+        "explanation": "Document Intelligence provides a prebuilt invoice model for standard invoice fields and line items. Starting with that specialized model is more direct than training a custom model or defining a custom analyzer.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
     },
     {
         "id": "95",
         "answer": "B",
-        "explanation": "Content Understanding custom analyzers support documents, images, audio, and video and can infer schema-described fields from unstructured content without labeled training examples. A single structured-document prebuilt cannot cover the multimodal package.",
+        "explanation": "Content Understanding custom analyzers support documents, images, audio, and video and can infer schema-described fields from unstructured content without labeled training examples. A single structured-document prebuilt cannot cover the multimodal package. Each custom analyzer builds on a base analyzer for one content type: document, image, audio, or video.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
     },
@@ -702,7 +702,7 @@
     {
         "id": "101",
         "answer": "B",
-        "explanation": "A Document Intelligence custom neural model is designed for custom extraction from labeled structured or semi-structured documents with layout variation. The training build mode is neural; unrelated media and ranking services do not train field extraction.",
+        "explanation": "A Document Intelligence custom neural model is designed for custom extraction from labeled structured or semi-structured documents with layout variation. The training build mode is neural.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/custom-neural?view=doc-intel-4.0.0"
     },
@@ -940,7 +940,7 @@
     {
         "id": "135",
         "answer": "B",
-        "explanation": "Foundry workflow Power Fx expressions prefix local variables with Local., and Upper transforms a string to uppercase. System. is reserved for documented system variables rather than saved local values.",
+        "explanation": "Foundry workflow Power Fx expressions prefix local variables with Local., and Upper transforms a string to uppercase. System. is reserved for documented system variables rather than saved local values. Foundry retired visual workflows on December 1, 2026; YAML workflow definitions still run when deployed as hosted agents.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
     },
@@ -989,7 +989,7 @@
     {
         "id": "142",
         "answer": "1-A, 2-B",
-        "explanation": "The agent must declare the file_search tool and attach a vector-store ID through its file-search resources. A file ID or conversation ID does not identify the indexed retrieval collection.",
+        "explanation": "The agent must declare the file_search tool and attach a vector-store ID through vector_store_ids. A file ID or conversation ID does not identify the indexed retrieval collection.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search"
     },
@@ -1122,7 +1122,7 @@
     {
         "id": "161",
         "answer": "C",
-        "explanation": "Content Understanding analyzers are designed for schema-based extraction across documents, images, audio, and video. Document Intelligence remains strong for supported document-centric and stable-layout workloads but is not a universal multimedia parser.",
+        "explanation": "Content Understanding analyzers are designed for schema-based extraction across documents, images, audio, and video. Document Intelligence remains strong for supported document-centric and stable-layout workloads but is not a universal multimedia parser. Each custom analyzer builds on a base analyzer for one content type: document, image, audio, or video.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
     },
@@ -1872,7 +1872,7 @@
     {
         "id": "280",
         "answer": "1-C, 2-B, 3-C",
-        "explanation": "Speech batch transcription accepts stored audio through contentUrls. The 2025-10-15 submit operation creates an asynchronous job, diarizationEnabled requests speaker separation, and timeToLiveHours controls completed-job retention.",
+        "explanation": "Speech batch transcription accepts stored audio through contentUrls. The 2025-10-15 submit operation creates an asynchronous job, the diarization object with enabled set to true requests speaker separation, and timeToLiveHours controls completed-job retention.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription"
     },
@@ -1914,7 +1914,7 @@
     {
         "id": "286",
         "answer": "A, B, C, D",
-        "explanation": "Hybrid retrieval combines keyword and vector result lists, filters constrain results to the correct equipment and revision, and semantic ranking improves relevance. Random retrieval and discarded metadata undermine grounding.",
+        "explanation": "Hybrid retrieval combines keyword and vector result lists, filters constrain results to the correct equipment and revision, and semantic ranking improves relevance.",
         "source": "sefstratiou-ai/ai-103-practice-exam",
         "reference": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking"
     },

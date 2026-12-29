@@ -2494,7 +2494,7 @@
     },
     {
         "id": "183",
-        "text": "A scenario states the solution must run fully offline on a mobile device with strict latency under 200ms, performing simple intent classification.",
+        "text": "A solution must run fully offline on a mobile device, with latency under 200 ms, and perform simple intent classification. Which model type should be used?",
         "options": [
             "A. LLM",
             "B. Multimodal model",
@@ -2504,7 +2504,7 @@
     },
     {
         "id": "184",
-        "text": "A scenario describes a task that is broad and ambiguous in scope, requiring the model to plan multiple steps, but includes no cost, latency, offline, or modality constraints.",
+        "text": "A solution must handle broad, ambiguous text requests and plan multiple steps. It has no cost, latency, or offline constraints. Which model type should be used?",
         "options": [
             "A. Multimodal model",
             "B. Foundry Tool",
@@ -2514,7 +2514,7 @@
     },
     {
         "id": "185",
-        "text": "A distractor option offers \"a more powerful LLM\" for a task that requires reading a scanned image of a handwritten form. Why is this wrong?",
+        "text": "A task requires reading a scanned image of a handwritten form. Why is a more powerful text-only LLM the wrong choice?",
         "options": [
             "A. Foundry Tools are always required for scanned documents",
             "B. Modality mismatch \u2014 no LLM reasoning capability substitutes for the ability to process image input",
@@ -2764,7 +2764,7 @@
     },
     {
         "id": "210",
-        "text": "Which environment variable must be set for the model deployment name?\n\n```python\nagent = project_client.agents.create_agent(\n    model=os.environ[\"MODEL_DEPLOYMENT_NAME\"],\n    name=\"my-agent\",\n    instructions=\"You are a helpful agent\",\n    tools=code_interpreter.definitions,\n    tool_resources=code_interpreter.resources,\n)\n```",
+        "text": "Which environment variable must be set for the model deployment name?\n\n```python\nagent = project.agents.create_version(\n    agent_name=\"my-agent\",\n    definition=PromptAgentDefinition(\n        model=os.environ[\"MODEL_DEPLOYMENT_NAME\"],\n        instructions=\"You are a helpful agent\",\n        tools=[CodeInterpreterTool()],\n    ),\n)\n```",
         "options": [
             "A. SPEECH_REGION",
             "B. MODEL_DEPLOYMENT_NAME",
@@ -2834,7 +2834,7 @@
     },
     {
         "id": "217",
-        "text": "Which tool is enabled for this Foundry agent?\n\n```python\nfrom azure.ai.projects.models import CodeInterpreterTool, PromptAgentDefinition\n\nagent = project.agents.create_version(\n    agent_name=\"my-agent\",\n    definition=PromptAgentDefinition(\n        model=\"gpt-4.1\",\n        instructions=\"Use the Code Interpreter tool when asked to visualize numbers.\",\n        tools=[CodeInterpreterTool()],\n    ),\n)\n```",
+        "text": "Which tool is enabled for this Foundry agent?\n\n```python\nfrom azure.ai.projects.models import CodeInterpreterTool, PromptAgentDefinition\n\nagent = project.agents.create_version(\n    agent_name=\"my-agent\",\n    definition=PromptAgentDefinition(\n        model=\"gpt-5-mini\",\n        instructions=\"Use the Code Interpreter tool when asked to visualize numbers.\",\n        tools=[CodeInterpreterTool()],\n    ),\n)\n```",
         "options": [
             "A. Code Interpreter",
             "B. Speech translation",
@@ -2844,12 +2844,12 @@
     },
     {
         "id": "218",
-        "text": "Which two arguments connect the Azure AI Search tool to the agent?\n\n```python\nagent = project_client.agents.create_agent(\n    model=model_deployment_name,\n    name=\"my-agent\",\n    instructions=\"You are a helpful agent\",\n    tools=ai_search.definitions,\n    tool_resources=ai_search.resources,\n)\n```",
+        "text": "Which two arguments identify the search index that this agent's Azure AI Search tool queries?\n\n```python\nagent = project.agents.create_version(\n    agent_name=\"my-agent\",\n    definition=PromptAgentDefinition(\n        model=\"gpt-5-mini\",\n        instructions=\"Answer from the search index and cite sources.\",\n        tools=[\n            AzureAISearchTool(\n                azure_ai_search=AzureAISearchToolResource(\n                    indexes=[\n                        AISearchIndexResource(\n                            project_connection_id=connection_id,\n                            index_name=\"policies\",\n                            query_type=AzureAISearchQueryType.SIMPLE,\n                        ),\n                    ]\n                )\n            )\n        ],\n    ),\n)\n```",
         "options": [
-            "A. top and select",
-            "B. tools=ai_search.definitions and tool_resources=ai_search.resources",
-            "C. model and name",
-            "D. instructions and name"
+            "A. agent_name and query_type",
+            "B. project_connection_id and index_name",
+            "C. model and agent_name",
+            "D. instructions and query_type"
         ]
     },
     {
@@ -2874,7 +2874,7 @@
     },
     {
         "id": "221",
-        "text": "What is the maximum output token value requested for the image analysis response?\n\n```python\ncompletion = client.chat.completions.create(\n    model=\"gpt-4o\",\n    messages=[{\"role\": \"user\", \"content\": content}],\n    max_tokens=300,\n)\n```",
+        "text": "What is the maximum output token value requested for the image analysis response?\n\n```python\ncompletion = client.chat.completions.create(\n    model=\"gpt-5-mini\",\n    messages=[{\"role\": \"user\", \"content\": content}],\n    max_completion_tokens=300,\n)\n```",
         "options": [
             "A. 10",
             "B. 5000",
@@ -2886,8 +2886,8 @@
         "id": "222",
         "text": "Which part of the message provides the natural-language question about the image?\n\n```python\ncontent = [\n    {\"type\": \"text\", \"text\": \"What's in this image?\"},\n    {\"type\": \"image_url\", \"image_url\": {\"url\": image_url}},\n]\n```",
         "options": [
-            "A. max_tokens=300",
-            "B. model=\"gpt-4o\"",
+            "A. max_completion_tokens=300",
+            "B. model=\"gpt-5-mini\"",
             "C. {\"type\": \"text\", \"text\": \"What's in this image?\"}",
             "D. {\"type\": \"image_url\", ...}"
         ]
@@ -2954,7 +2954,7 @@
     },
     {
         "id": "229",
-        "text": "Which transport does the Voice Live API use for server-to-server real-time events?\n\n```python\n# Conceptual Voice Live connection flow\nasync with VoiceLiveClient(endpoint=endpoint, credential=credential) as client:\n    async with client.connect(model=\"gpt-4o-realtime\") as connection:\n        await connection.session.update(session={\n            \"modalities\": [\"text\", \"audio\"],\n            \"instructions\": \"You are a helpful voice agent.\"\n        })\n```",
+        "text": "Which transport does the Voice Live API use for server-to-server real-time events?\n\n```python\n# Conceptual Voice Live connection flow\nasync with VoiceLiveClient(endpoint=endpoint, credential=credential) as client:\n    async with client.connect(model=\"gpt-realtime-2.1\") as connection:\n        await connection.session.update(session={\n            \"modalities\": [\"text\", \"audio\"],\n            \"instructions\": \"You are a helpful voice agent.\"\n        })\n```",
         "options": [
             "A. SMTP messages",
             "B. Batch REST polling only",

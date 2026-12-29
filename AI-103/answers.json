@@ -1469,7 +1469,7 @@
     {
         "id": "218",
         "answer": "B",
-        "explanation": "Foundry agent tools commonly pass both tool definitions and their resources into agent creation.",
+        "explanation": "project_connection_id points to the project connection for the search service, and index_name selects the index on that service.",
         "source": "pvejayan/ai103-exam-simulator"
     },
     {
@@ -1487,7 +1487,7 @@
     {
         "id": "221",
         "answer": "D",
-        "explanation": "The request sets max_tokens to 300.",
+        "explanation": "The request sets max_completion_tokens to 300.",
         "source": "pvejayan/ai103-exam-simulator"
     },
     {

@@ -4582,7 +4582,7 @@ Actual code execution should use the managed Foundry code interpreter tool rathe
 
 ## Question #183
 
-A scenario states the solution must run fully offline on a mobile device with strict latency under 200ms, performing simple intent classification.
+A solution must run fully offline on a mobile device, with latency under 200 ms, and perform simple intent classification. Which model type should be used?
 
 - **A.** LLM
 - **B.** Multimodal model
@@ -4601,7 +4601,7 @@ Offline + strict latency + narrow task is the textbook SLM trigger, even though 
 
 ## Question #184
 
-A scenario describes a task that is broad and ambiguous in scope, requiring the model to plan multiple steps, but includes no cost, latency, offline, or modality constraints.
+A solution must handle broad, ambiguous text requests and plan multiple steps. It has no cost, latency, or offline constraints. Which model type should be used?
 
 - **A.** Multimodal model
 - **B.** Foundry Tool
@@ -4620,7 +4620,7 @@ Absent any constraint, default to the model matching the reasoning complexity: L
 
 ## Question #185
 
-A distractor option offers "a more powerful LLM" for a task that requires reading a scanned image of a handwritten form. Why is this wrong?
+A task requires reading a scanned image of a handwritten form. Why is a more powerful text-only LLM the wrong choice?
 
 - **A.** Foundry Tools are always required for scanned documents
 - **B.** Modality mismatch — no LLM reasoning capability substitutes for the ability to process image input
@@ -5146,12 +5146,13 @@ The top parameter limits the returned results to five documents.
 Which environment variable must be set for the model deployment name?
 
 ```python
-agent = project_client.agents.create_agent(
-    model=os.environ["MODEL_DEPLOYMENT_NAME"],
-    name="my-agent",
-    instructions="You are a helpful agent",
-    tools=code_interpreter.definitions,
-    tool_resources=code_interpreter.resources,
+agent = project.agents.create_version(
+    agent_name="my-agent",
+    definition=PromptAgentDefinition(
+        model=os.environ["MODEL_DEPLOYMENT_NAME"],
+        instructions="You are a helpful agent",
+        tools=[CodeInterpreterTool()],
+    ),
 )
 ```
 
@@ -5344,7 +5345,7 @@ from azure.ai.projects.models import CodeInterpreterTool, PromptAgentDefinition
 agent = project.agents.create_version(
     agent_name="my-agent",
     definition=PromptAgentDefinition(
-        model="gpt-4.1",
+        model="gpt-5-mini",
         instructions="Use the Code Interpreter tool when asked to visualize numbers.",
         tools=[CodeInterpreterTool()],
     ),
@@ -5368,22 +5369,35 @@ The agent definition includes CodeInterpreterTool(), enabling code interpreter c
 
 ## Question #218
 
-Which two arguments connect the Azure AI Search tool to the agent?
+Which two arguments identify the search index that this agent's Azure AI Search tool queries?
 
 ```python
-agent = project_client.agents.create_agent(
-    model=model_deployment_name,
-    name="my-agent",
-    instructions="You are a helpful agent",
-    tools=ai_search.definitions,
-    tool_resources=ai_search.resources,
+agent = project.agents.create_version(
+    agent_name="my-agent",
+    definition=PromptAgentDefinition(
+        model="gpt-5-mini",
+        instructions="Answer from the search index and cite sources.",
+        tools=[
+            AzureAISearchTool(
+                azure_ai_search=AzureAISearchToolResource(
+                    indexes=[
+                        AISearchIndexResource(
+                            project_connection_id=connection_id,
+                            index_name="policies",
+                            query_type=AzureAISearchQueryType.SIMPLE,
+                        ),
+                    ]
+                )
+            )
+        ],
+    ),
 )
 ```
 
-- **A.** top and select
-- **B.** tools=ai_search.definitions and tool_resources=ai_search.resources
-- **C.** model and name
-- **D.** instructions and name
+- **A.** agent_name and query_type
+- **B.** project_connection_id and index_name
+- **C.** model and agent_name
+- **D.** instructions and query_type
 
 <details>
 <summary>Solution</summary>
@@ -5392,7 +5406,7 @@ agent = project_client.agents.create_agent(
 
 **Correct Answer:** B
 
-Foundry agent tools commonly pass both tool definitions and their resources into agent creation.
+project_connection_id points to the project connection for the search service, and index_name selects the index on that service.
 </details>
 
 ## Question #219
@@ -5467,9 +5481,9 @@ What is the maximum output token value requested for the image analysis response
 
 ```python
 completion = client.chat.completions.create(
-    model="gpt-4o",
+    model="gpt-5-mini",
     messages=[{"role": "user", "content": content}],
-    max_tokens=300,
+    max_completion_tokens=300,
 )
 ```
 
@@ -5485,7 +5499,7 @@ completion = client.chat.completions.create(
 
 **Correct Answer:** D
 
-The request sets max_tokens to 300.
+The request sets max_completion_tokens to 300.
 </details>
 
 ## Question #222
@@ -5499,8 +5513,8 @@ content = [
 ]
 ```
 
-- **A.** max_tokens=300
-- **B.** model="gpt-4o"
+- **A.** max_completion_tokens=300
+- **B.** model="gpt-5-mini"
 - **C.** {"type": "text", "text": "What's in this image?"}
 - **D.** {"type": "image_url", ...}
 
@@ -5703,7 +5717,7 @@ Which transport does the Voice Live API use for server-to-server real-time event
 ```python
 # Conceptual Voice Live connection flow
 async with VoiceLiveClient(endpoint=endpoint, credential=credential) as client:
-    async with client.connect(model="gpt-4o-realtime") as connection:
+    async with client.connect(model="gpt-realtime-2.1") as connection:
         await connection.session.update(session={
             "modalities": ["text", "audio"],
             "instructions": "You are a helpful voice agent."

@@ -1,0 +1,1906 @@
+[
+    {
+        "id": "1",
+        "answer": "D",
+        "explanation": "Fairness ensures that AI systems treat all people equitably and do not allocate opportunities or resources unevenly based on demographic traits like gender, race, or age. Resume screening favoring male candidates due to historical recruitment imbalances is a breakdown of fairness.\n\nReliability and safety deals with operational robustness. Transparency involves explainability. Accountability deals with governance and audit structures.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "2",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "The Read model extracts printed and handwritten text. Prebuilt Invoice extracts standard fields like tax, totals, and vendors automatically out-of-the-box.\n\nCustom Classifiers only require a minimum of 5 training documents per class, not 100.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/custom-classifier"
+    },
+    {
+        "id": "3",
+        "answer": "D",
+        "explanation": "Azure Language in Foundry Tools is the specific suite purpose-built for text analysis workloads, including Sentiment Analysis and Key Phrase Extraction.\n\nSpeech targets audio streams. Vision processes images and video. Document Intelligence parses structured files like tables/forms rather than contextual text semantics.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "4",
+        "answer": "C",
+        "explanation": "When an LLM invents facts not supported by its source data, it is experiencing a hallucination. Implementing Retrieval-Augmented Generation (RAG) grounds the model by providing relevant context retrieved from a reliable datastore (the patient record) in the prompt window.\n\nData drift involves feature deviations over time. Fine-tuning modifies core parameters but does not eliminate hallucinations as robustly as context grounding via RAG. Raising temperature increases randomness, which actively exacerbates hallucinations.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "5",
+        "answer": "A, D",
+        "explanation": "Transparency implies that a system's mechanics, boundaries, and documentation are clearly explained to operators, and that users are made aware whenever they are communicating with an AI entity.\n\nFallback loops relate to Reliability and Safety. Data encryption relates to Privacy and Security.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "6",
+        "answer": "B",
+        "explanation": "Microsoft Foundry Content Filters are native, out-of-the-box infrastructure blocks designed precisely to scan, detect, and intercept harmful text streams across specific tiers without requiring manual code orchestration.\n\nCustom wrappers increase manual architecture overhead. Prompt engineering constraints can be bypassed via prompt injections. RBAC manages resource control access rather than string validation.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+    },
+    {
+        "id": "7",
+        "answer": "1-A, 2-A",
+        "explanation": "In the formal Azure OpenAI Python SDK chat completions schema, the array containing historical chat records is passed to the parameter named 'messages', and the parameter controlling creative variability is named 'temperature'.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/chatgpt"
+    },
+    {
+        "id": "8",
+        "answer": "1-A, 2-B",
+        "explanation": "Document Intelligence is built to parse layout forms, structural text grids, and tables from files like scanned physical PDFs. Redacting PII tokens from text fields is an advanced semantic NLP service handled natively by Azure Language in Foundry Tools.\n\nDocument Intelligence cannot process plain text inputs directly for PII redaction. Language does not extract structural coordinate tables from PDF images.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "9",
+        "answer": "D",
+        "explanation": "Subjecting systems to adversarial simulation environments ensures that they operate reliably under rigorous real-world conditions, preventing physical or economic harm during unexpected structural failures.\n\nInclusiveness deals with disability accessibility. Transparency deals with model descriptions. Fairness deals with demographic bias.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "10",
+        "answer": "1-B, 2-A, 3-A",
+        "explanation": "Few-shot prompting changes the context layout passed inside the token window; it does NOT alter the structural weights of the model via backpropagation (which is fine-tuning). System prompts establish personas, and decreasing temperature forces deterministic choices.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "11",
+        "answer": "A",
+        "explanation": "Azure Speech in Foundry Tools contains both Speech-to-Text (converting vocals to strings) and Text-to-Speech (rendering audio responses), covering the entire IVR workload workflow.\n\nSearch handles data querying. Vision handles imagery. Document Intelligence processes layout forms.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview"
+    },
+    {
+        "id": "12",
+        "answer": "A, C, E",
+        "explanation": "Creating original code scripts, synthesizing new imagery, and condensing content into concise text summaries represent quintessential capabilities of generative AI models.\n\nClustering database partitions is a traditional machine learning task. Data clearing of physical routing hardware is a network administration task.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "13",
+        "answer": "C",
+        "explanation": "Landmark detection, object/animal tagging, and image caption generation are all native out-of-the-box features of Azure Vision in Foundry Tools.\n\nLanguage parses text files. Document Intelligence reads invoices/forms. Speech transcribes audio files.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "14",
+        "answer": "B",
+        "explanation": "Connecting an external vector search engine (Foundry IQ, formerly Azure AI Search) to supply internal organizational data context to an LLM runtime loop implements a standard RAG architecture pattern.\n\nFine-tuning modifies model parameter weights. Hyperparameter optimization configures model baseline metrics. RLHF trains models using human ranking.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "15",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Speech transcribes real-time and enables custom voices. Speech translation can translate audio directly into other languages (audio-to-audio or audio-to-text) without requiring a standalone manual Azure Language text configuration.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview"
+    },
+    {
+        "id": "16",
+        "answer": "A",
+        "explanation": "Azure Speech in Foundry Tools translates speaker audio, Azure Vision in Foundry Tools analyzes diagram imagery, and Azure OpenAI acts as the central intelligence node, all unified inside Microsoft Foundry.\n\nDocument Intelligence alone cannot caption or answer queries. Language/SQL does not handle slide vision. Video indexer does not do Q&A on text chapters.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "17",
+        "answer": "B",
+        "explanation": "Accountability establishes that organizational creators and human overseers remain legally and operationally answerable for the behavior, auditing, and broader impacts of their AI systems.\n\nFairness prevents bias. Privacy protects records. Inclusiveness handles accessibility.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "18",
+        "answer": "A",
+        "explanation": "Extracting structural form text, specific fields (like SSNs), and key-value tables from complex multi-page PDF documents is the core competency of Azure Document Intelligence in Foundry Tools.\n\nLanguage parses text strings. Face API detects faces. Custom Vision classifies images.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview"
+    },
+    {
+        "id": "19",
+        "answer": "C",
+        "explanation": "Higher temperature values (closer to 1.0) increase structural randomness, encouraging creative and highly varied vocabulary output.\n\nTemperature 0.0 forces determinism. Disabling prompts degrades behavior. Restricting tokens to 5 cuts off outputs.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "20",
+        "answer": "1-B, 2-C, 3-A, 4-D",
+        "explanation": "First, raw assets must be chunked and indexed into vector space (1). Later, a user submits a query (2). The system searches the vector index to retrieve matching text segments (3). Finally, the LLM generates a grounded answer based on that retrieved context (4).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "21",
+        "answer": "C",
+        "explanation": "At their fundamental technical level, autoregressive Large Language Models are sophisticated token prediction mechanisms that estimate the next most likely word fragment using probability tables.\n\nLLMs do not run server telemetry, encrypt credit cards inside weights, or auto-scrape real-time news to modify parameters dynamically.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "22",
+        "answer": "C",
+        "explanation": "Providing open, visible information regarding model architecture selection, collected training assets, and operational logic directly fulfills the Transparency principle.\n\nFairness avoids bias. Privacy protects records. Inclusiveness handles accessibility.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "23",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Object detection provides bounding boxes. Classification tags whole images without spatial limits. The Face API contains advanced features designed explicitly to match and verify identities against galleries, so statement 3 is false.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity"
+    },
+    {
+        "id": "24",
+        "answer": "B",
+        "explanation": "Supplying a small set of concrete examples directly inside the text prompt context window to demonstrate desired output patterns is called few-shot learning.\n\nZero-shot includes no examples. Fine-tuning alters model weights via backpropagation. Prompt injection is an exploit.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "25",
+        "answer": "B",
+        "explanation": "Microsoft Foundry is Microsoft's unified development platform to explore, build, test, and deploy enterprise generative AI solutions and frontier models.\n\nData Factory manages pipelines. Cosmos DB is a database. DevOps handles CI/CD.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview"
+    },
+    {
+        "id": "26",
+        "answer": "D",
+        "explanation": "Leaving highly sensitive personal medical records unencrypted in accessible storage endpoints represents a critical breakdown of the Privacy and Security standard.\n\nAccountability handles oversight. Fairness targets bias. Inclusiveness handles accessibility.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "27",
+        "answer": "B, D",
+        "explanation": "Document/transcript summarization and Named Entity Recognition (NER) are native textual services housed inside Azure Language in Foundry Tools.\n\nAudio transcription and vocal stream generation belong to Azure Speech services.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "28",
+        "answer": "A",
+        "explanation": "System prompts are instructions that hardcode institutional behavioral guardrails, conversational alignment profiles, and operational tasks for an LLM before user interaction starts.\n\nSystem prompts do not compute token costs, compress database records, or set firewall configurations.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "29",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Agents evaluate intent and call tools. Chatbots regularly utilize NLP models rather than strictly hardcoded branching code trees. Microsoft Foundry supports multi-agent orchestrations.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "30",
+        "answer": "D",
+        "explanation": "Text embedding models are explicitly designed to translate words and phrases into mathematical vectors that represent their core semantic meaning within high-dimensional space.\n\nGPT-Image-2 generates images. GPT-4o-mini is for chat text generation. Whisper transcribes audio.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings"
+    },
+    {
+        "id": "31",
+        "answer": "1-B, 2-A, 3-C",
+        "explanation": "Zero-shot includes no examples. Chain-of-thought requests sequential step-by-step logic. Prompt injection is an adversarial system exploit.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "32",
+        "answer": "A",
+        "explanation": "Sentiment Analysis can identify aggressive language trends, while PII Redaction detects and scrubs sensitive credentials dynamically.\n\nTranslation translates. Summarization condenses. Custom classification labels files, but does not sanitize inputs or read sentiment tones out of the box in a single interface config.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "33",
+        "answer": "B",
+        "explanation": "The creation of hyper-realistic digital deepfakes, synthesized voice clips, and manipulated media is a primary societal hazard of advanced generative systems.\n\nStorage efficiency, power reduction, and firewall removals are not standard social hazards associated with generative AI media manipulation.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/overview"
+    },
+    {
+        "id": "34",
+        "answer": "B",
+        "explanation": "Document Intelligence features an out-of-the-box Prebuilt Receipt Model explicitly optimized to extract data points like merchant names, transaction line items, and totals from receipt formats.\n\nFace API extracts face geometries. Speech checks voice. GPT-Image-2 generates images.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/receipt"
+    },
+    {
+        "id": "35",
+        "answer": "C",
+        "explanation": "Systematically applying lower scores to specific regional demographics due to inherited training inequalities is an objective demonstration of algorithmic data bias.\n\nTransparency relates to explanations. Token over-parameterization relates to context size. Perfect fairness would not show bias.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "36",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Content filters block hate, sexual, violence, and self-harm. Filters evaluate both incoming user prompts AND outbound model responses across adjustable severity limits (Low, Medium, High), so statement 2 is false.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+    },
+    {
+        "id": "37",
+        "answer": "C",
+        "explanation": "Fine-tuning is the process of altering the actual internal weight configurations of an established model by running backpropagation using specialized secondary training datasets.\n\nPrompt engineering does not modify weights. RAG retrieves files at query time. Token clearing is not a model modification method.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/overview"
+    },
+    {
+        "id": "38",
+        "answer": "A",
+        "explanation": "Converting vocal recordings and phone support audio streams into readable text files is the primary objective of Azure Speech (Speech-to-Text).\n\nLanguage parses text strings. Vision processes images. Document Intelligence reads invoices.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text"
+    },
+    {
+        "id": "39",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Key phrase extraction returns the main talking points of a text. Language detection returns the detected language with a confidence score. Entity recognition supports many languages directly, so no translation step is needed for Spanish or French.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "40",
+        "answer": "B",
+        "explanation": "Forcing an LLM to generate its intermediate logical paths explicitly using phrases like 'think step-by-step' is the definition of Chain-of-Thought prompting.\n\nNegative prompting lists blocked terms. Zero-shot provides no examples. Hyperparameter tuning is deep learning configuration.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "41",
+        "answer": "C",
+        "explanation": "Segmenting, processing, or classifying pixels in an aerial photograph to isolate geographic boundaries is a core Computer Vision workload.\n\nFraud detection is anomaly detection. Translation is NLP. Clustering users is an unsupervised machine learning task.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "42",
+        "answer": "1-A, 2-C, 3-B",
+        "explanation": "Fairness ensures equitable performance across different demographics. Privacy and Security covers encrypting data in transit (HTTPS). Reliability and Safety involves robust fail-safe mechanics for hardware failures.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "43",
+        "answer": "1-A, 2-C",
+        "explanation": "Fairness means that an AI system treats all people equitably and does not discriminate by traits such as age. Transparency includes telling users when they are interacting with an AI system.\n\nInclusiveness is about accessibility for people of all abilities, and Accountability is about human oversight and responsibility.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "44",
+        "answer": "B",
+        "explanation": "Preventing adversarial attacks and securing databases is a core objective of Privacy and Security.\n\nInclusiveness, Fairness, and Transparency focus on accessibility, non-discrimination, and explainability respectively.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "45",
+        "answer": "B",
+        "explanation": "Implementing human fallback loops for low-confidence or corrupted inputs maintains operational safety and prevents harm, supporting Reliability and Safety.\n\nAccessibility (Inclusiveness), bias mitigation (Fairness), and explanations (Transparency) do not directly cover mechanical human fallbacks.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "46",
+        "answer": "D",
+        "explanation": "Tagging visual elements in images (like chairs or tables) is a core capability of Image Analysis in Computer Vision.\n\nNER parses text. Speech translation handles audio. Regression predicts numbers.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "47",
+        "answer": "C",
+        "explanation": "Speech Translation converts spoken audio directly to text or speech in another language.\n\nSentiment is text tone. OCR reads characters. Object detection locates visual items.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+    },
+    {
+        "id": "48",
+        "answer": "D",
+        "explanation": "Generative AI text models excel at parsing large texts and summarizing semantic context.\n\nNER extracts entities but does not synthesize summaries. OCR reads print characters. Regression forecasts numbers.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "49",
+        "answer": "D",
+        "explanation": "Sentiment Analysis analyzes text and outputs scores representing the tone or attitude (positive/negative/neutral).\n\nNER extracts tags. Translation changes language. Summarization condenses blocks.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview"
+    },
+    {
+        "id": "50",
+        "answer": "D",
+        "explanation": "LLMs pre-trained on code (like the GPT models) contain structural code generation, reasoning, and correction capabilities.\n\nRegression, vision, and clustering networks do not possess text/code syntax generation capabilities.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "51",
+        "answer": "A",
+        "explanation": "Parsing the menu photo requires Vision-to-Text (Multimodal LLM). Understanding questions requires Speech-to-Text, and replying requires Text-to-Speech.\n\nAnomaly detection, image classification, and clustering do not address multimodal question answering or vocal speech conversions.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "52",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Generative image models create synthetic images from text prompts. A regression model predicts numeric values and cannot hold a conversation. Text to speech synthesizes audio from written text.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "53",
+        "answer": "1-B, 2-C, 3-A",
+        "explanation": "Text translation handles language translation. Image generation creates novel imagery from text descriptions. Sentiment classification categorizes reviews based on emotional tone.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "54",
+        "answer": "A",
+        "explanation": "Generative language models produce text based on historical training data; they cannot predict future real-world events or generate facts about the future.\n\nModels are probabilistic, not deterministic. Temperature settings and SQL conversions do not grant predictive future vision.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "55",
+        "answer": "B",
+        "explanation": "The Microsoft Foundry resource is the top-level Azure resource where you manage governance settings such as networking, security, connections, and model deployments.\n\nA Foundry project is a development boundary inside that resource, so the resource must exist first. Model deployments and compute do not define the security perimeter.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "56",
+        "answer": "A",
+        "explanation": "A Foundry project is the development boundary inside a Foundry resource where a team builds, tests, and evaluates its use cases.\n\nThe model catalog lists models. Compute nodes provide processing power but not project boundaries. Billing scopes manage costs.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "57",
+        "answer": "B",
+        "explanation": "GPT-4o is the multimodal conversational model family supporting text, code, and images.\n\nText-Embedding generates vectors. GPT-Image-2 generates images from text. Whisper transcribes audio.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "58",
+        "answer": "B",
+        "explanation": "Custom blocklists in Content Filtering detect and block exact term matches in inputs and outputs.\n\nStandard filters target general harm (hate, sexual), not business-specific terms. System prompts can fail to block terms consistently. Temperature is for variance.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/use-blocklists"
+    },
+    {
+        "id": "59",
+        "answer": "C",
+        "explanation": "Standard (Pay-As-You-Go) deployments bill based on token usage volume, perfect for variable workloads.\n\nPTU guarantees throughput but charges a fixed rate for provisioned capacity. Local containers and reserved instances are not standard pay-per-token Azure OpenAI models.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+    },
+    {
+        "id": "60",
+        "answer": "D",
+        "explanation": "The Model Catalog contains a collection of Microsoft, OpenAI, and open-source models for comparison and deployment.\n\nPrompt flow is for workflows. Connections link data resources. Content filters manage safety.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview"
+    },
+    {
+        "id": "61",
+        "answer": "B",
+        "explanation": "Networking and security are governed on the Foundry resource, so the settings cover all projects in it.\n\nConfiguring each project separately duplicates work. Model deployment settings and database connectors do not control the network access of the platform.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "62",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Azure OpenAI models can be customized by fine-tuning in Microsoft Foundry. GPT-4o is multimodal and accepts images as well as text. Default content filtering applies to all models except audio transcription models.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/default-safety-policies"
+    },
+    {
+        "id": "63",
+        "answer": "1-A, 2-B, 3-C",
+        "explanation": "Text-Embedding-3 creates high-dimensional vector representations. GPT-4o conducts multi-modal chat conversations. Whisper transcribes speech audio into text.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "64",
+        "answer": "A",
+        "explanation": "The Microsoft Foundry portal provides developers and analysts with visual playgrounds, prompt design boxes, and catalog deployment controls.\n\nAzure Portal handles infrastructure resources. CLI is code command-line. Storage explorer is for database file browsing.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/concept-playgrounds"
+    },
+    {
+        "id": "65",
+        "answer": "D",
+        "explanation": "OCR is the capability designed to extract printed or handwritten text characters from images.\n\nObject detection returns bounding boxes. Face API detects faces. Spatial analysis tracks movement streams.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr"
+    },
+    {
+        "id": "66",
+        "answer": "A",
+        "explanation": "Image Analysis tags subjects, analyzes content safety (mature content), and generates descriptions.\n\nDocument intelligence handles paper templates. Language handles text documents. Face API checks biometric attributes.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "67",
+        "answer": "B",
+        "explanation": "The Layout model extracts text layout, selection marks, and structured table hierarchies from document files.\n\nRead model only retrieves raw text lines. Custom classifier categorizes document classes. Invoice model targets invoice templates, not arbitrary tabular reports.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/layout"
+    },
+    {
+        "id": "68",
+        "answer": "A",
+        "explanation": "Detecting bottles is Object Detection. Reading serials is OCR. Identifying brands is Image Analysis/tagging.\n\nDocument Intelligence is for document forms, not physical object recycling on conveyor belts. Face API targets faces. Spatial analysis tracks movement vectors, not object features.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "69",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "The Face API handles identity verification. Document Intelligence Layout extracts tables. OCR in Azure Vision in Foundry Tools is capable of extracting both printed and handwritten text.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity"
+    },
+    {
+        "id": "70",
+        "answer": "A",
+        "explanation": "Face API returns a face rectangle coordinates bounding box (top, left, width, height) indicating face position.\n\nIt does not return GPS coordinates, index IDs, or full 3D head meshes natively by default.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/face/concept-face-detection"
+    },
+    {
+        "id": "71",
+        "answer": "D",
+        "explanation": "Azure Translator translates text and documents between many languages.\n\nSpeech is for audio. Vision is for images. Document Intelligence extracts data from forms and documents.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/overview"
+    },
+    {
+        "id": "72",
+        "answer": "B",
+        "explanation": "Text-to-Speech converts text directions into spoken audio.\n\nSpeech-to-Text transcribes. Language detection tags language codes. NER extracts text tags.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech"
+    },
+    {
+        "id": "73",
+        "answer": "C",
+        "explanation": "The PII feature in Azure Language in Foundry Tools identifies and redacts sensitive personal identifiers from text blocks.\n\nSentiment, language detection, and summarization do not isolate and redact sensitive personal identifiers.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "74",
+        "answer": "C",
+        "explanation": "Custom Voice allows developers to train a custom voice synthesis model based on recording tracks.\n\nStandard TTS uses prebuilt system voices. Speech-to-Text custom models improve transcription accuracy, they do not output audio. Diarization labels speaker turns.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/custom-neural-voice"
+    },
+    {
+        "id": "75",
+        "answer": "C",
+        "explanation": "Speaker Diarization distinguishes between different speakers in audio tracks and labels their utterances in the transcription.\n\nSSML tags format synthesis. Pronunciation assessment evaluates speech quality. Custom Voice is for output synthesis.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization"
+    },
+    {
+        "id": "76",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "PII Detection identifies and redacts credit cards and other sensitive values. Speech Translation handles spoken language translation directly. CLU is designed for dialogue intent extraction, not audio translation.\n\nCLU acts on text inputs for intent and entity mapping; it does not translate audio streams.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "77",
+        "answer": "A",
+        "explanation": "The Search Index in Foundry IQ (Azure AI Search) holds vector representations and text fields to support similarity matching.\n\nModel catalog stores models. Compute nodes provide processing power. Storage queues handle message queues.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "78",
+        "answer": "C",
+        "explanation": "SpeechConfig is the initialization class for the Azure Speech SDK, exported by the `azure-cognitiveservices-speech` library.\n\nLanguage, OpenAI, and Identity packages do not export the SpeechConfig class.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+    },
+    {
+        "id": "79",
+        "answer": "D",
+        "explanation": "A chatbot returns conversational text responses directly, without dynamic tools or state modification.\n\nAgents utilize reasoning to call external APIs or modify databases. Vector search is an indexing process. Content filters block terms.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "80",
+        "answer": "B",
+        "explanation": "Vector search evaluates mathematical distance in semantic vector spaces, finding concepts related to queries even when spellings differ.\n\nKeyword search handles characters. Vector search does not train/fine-tune models or execute standard SQL joins.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "81",
+        "answer": "D",
+        "explanation": "Sentiment analysis calls are handled by the Azure Language service (via the Text Analytics client).\n\nOpenAI uses the `openai` SDK. Speech handles audio. Document Intelligence reads layouts.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/python/api/azure-ai-textanalytics/azure.ai.textanalytics.textanalyticsclient"
+    },
+    {
+        "id": "82",
+        "answer": "D",
+        "explanation": "Groundedness evaluates if the model's claims are supported by the retrieved context blocks.\n\nCoherence checks sentence flow. Fluency evaluates grammar. Relevance evaluates if it answers the query.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators"
+    },
+    {
+        "id": "83",
+        "answer": "B",
+        "explanation": "AI Agents use LLMs to select and invoke external tools (APIs, DBs) to accomplish tasks dynamically.\n\nChatbots only output text. Embeddings build vector coordinate points. Blocklists manage safety filters.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "84",
+        "answer": "B",
+        "explanation": "Content analysis is a long-running asynchronous operation. Methods that start with `begin_` return a poller that tracks the progress in the cloud, and `.result()` waits for the output.\n\nThe call is not immediate, does not run the analysis on the local machine, and does not need a Speech config.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/python/api/overview/azure/ai-contentunderstanding-readme"
+    },
+    {
+        "id": "85",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "RAG retrieves relevant external contexts at runtime without updating base model weights. Groundedness metrics verify that the model's outputs are strictly backed by the retrieved context.\n\nRAG avoids the need to retrain or fine-tune models daily to keep their knowledge fresh.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "86",
+        "answer": "1-A, 2-C",
+        "explanation": "Embedding models translate text search queries into mathematical vectors representing semantic concepts. Groundedness evaluations confirm whether model answers correspond strictly to the sourced context, flagging hallucinations.\n\nGroundedness tracks references compatibility, whereas Fluency checks readability grammar.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators"
+    },
+    {
+        "id": "87",
+        "answer": "B",
+        "explanation": "Checking approval differences across demographic groups supports the Fairness principle.\n\nThis does not check safety thresholds (Reliability), disability features (Inclusiveness), or legal liability (Accountability).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "88",
+        "answer": "A",
+        "explanation": "NER identifies named entities like organizations, brands, or places in text files.\n\nSentiment rates tone. PII targets private data. Language detection finds translation codes.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/overview"
+    },
+    {
+        "id": "89",
+        "answer": "D",
+        "explanation": "Speech-to-Text transcribes podcast audio tracks into written text files.\n\nText-to-Speech speaks text. Translation translates speech. PII sanitizes files.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/captioning-concepts"
+    },
+    {
+        "id": "90",
+        "answer": "B",
+        "explanation": "GPT-Image-2 is an image generation model in the Azure OpenAI model family.\n\nGPT-4o creates text. Embeddings generate vectors. Whisper transcribes speech.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "91",
+        "answer": "B",
+        "explanation": "The Read model extracts print and handwriting strings from documents without mapping fields.\n\nLayout model is for tables. Invoice model targets invoice templates. Classifiers route documents.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/read"
+    },
+    {
+        "id": "92",
+        "answer": "D",
+        "explanation": "This text defines the agent's persona and constraints, representing the System Prompt.\n\nUser prompts are questions. Few-shot requires demonstrations. Temperature is a value.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "93",
+        "answer": "B",
+        "explanation": "SSML is the standard markup for customizing speech synthesis (TTS) details (pauses, pitch).\n\nHTML5, Markdown, and XML schemas do not manage speech synthesis rendering variables.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup"
+    },
+    {
+        "id": "94",
+        "answer": "D",
+        "explanation": "The prebuilt Invoice model handles standard invoice templates, mapping fields automatically.\n\nCustom models require manual labeling. OCR + regex is fragile. Face API is for faces.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice"
+    },
+    {
+        "id": "95",
+        "answer": "D",
+        "explanation": "Fine-tuning requires an upload dataset of sample files to train the network weights.\n\nFilters do not need to be disabled. PTU deployments are pricing plans. Azure handles the GPU servers in the cloud.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/overview"
+    },
+    {
+        "id": "96",
+        "answer": "D",
+        "explanation": "To query a vector index, the text query must be converted to a vector embedding using the same model to ensure mathematical comparison matches.\n\nVector search uses vector dimensions, not SQL queries, PII sanitizers, or TTS files.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "97",
+        "answer": "1-B, 2-C",
+        "explanation": "Converting audio streams to text logs is Speech-to-Text. Sanitizing, masking, or redacting names and home addresses (PII) from strings is a feature of Azure Language PII Detection.\n\nPII redaction belongs to Azure Language in Foundry Tools, not Speech. CLU resolves dialog intent slot schemas.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "98",
+        "answer": "B",
+        "explanation": "Relevance measures how well the generated answer addresses the user query.\n\nGroundedness checks if it matches source text. Fluency evaluates grammar. Coherence checks structure.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators"
+    },
+    {
+        "id": "99",
+        "answer": "D",
+        "explanation": "SpeechRecognizer transcribes spoken audio waves to text files.\n\nText-to-speech speaks text. Language translators handle translations. Document Intelligence extracts tables.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+    },
+    {
+        "id": "100",
+        "answer": "A",
+        "explanation": "Publishing rules to support Transparency can introduce security exploits, violating the Security principle.\n\nFairness, reliability, and inclusiveness are not directly in conflict here.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "101",
+        "answer": "A",
+        "explanation": "RAG queries the live database and inserts the current status in the prompt, making it suitable for real-time data changes.\n\nFine-tuning every minute is computationally impossible and expensive. Regression predicts general numbers, not specific seat reservations. Filtering does not affect data queries.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "102",
+        "answer": "D",
+        "explanation": "PTU guarantees dedicated model capacity, offering predictable throughput and latency.\n\nStandard is shared capacity (latencies can fluctuate). Local containers and Global Standard do not guarantee dedicated cloud throughput.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types"
+    },
+    {
+        "id": "103",
+        "answer": "B",
+        "explanation": "All customers can adjust the blocking levels, but turning off the harm category filters for model outputs is available only to customers whom Microsoft has approved for modified guardrails. Completely disabling the default filters therefore needs an approved request.\n\nTemperature and PTU deployments do not affect content filtering.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+    },
+    {
+        "id": "104",
+        "answer": "1-B, 2-A, 3-C",
+        "explanation": "Speaker Diarization identifies who said what in a transcript. SSML tags customize pauses, pitch, and rates in voice synthesis. Custom Voice builds a unique synthetic voice profile for branding.\n\nDiarization distinguishes speaker voices; SSML adjusts synthesis characteristics.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview"
+    },
+    {
+        "id": "105",
+        "answer": "1-C, 2-A",
+        "explanation": "In the Azure SDK framework, AzureKeyCredential is imported from azure.core.credentials, and is used to wrap API keys to authenticate clients.\n\nazure.identity contains Microsoft Entra token credentials (like DefaultAzureCredential). TokenCredential and AzureIdentityCredential are not valid key credentials.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/python/api/overview/azure/ai-contentunderstanding-readme"
+    },
+    {
+        "id": "106",
+        "answer": "1-A, 2-C",
+        "explanation": "AudioConfig(filename=\"...\") is used to load a wav audio file, and it is passed to SpeechRecognizer using the keyword argument audio_config.\n\ndevice_name is for microphone indices. input_config and stream do not map to the speech recognizer audio parameters directly.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+    },
+    {
+        "id": "107",
+        "answer": "1-B, 2-C",
+        "explanation": "In the OpenAI v1+ Python SDK, embeddings are generated via client.embeddings.create where the text is passed to the parameter named input.\n\ncompletions is for text chat results. prompt and query are parameters for completion calls, not embedding requests.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings"
+    },
+    {
+        "id": "108",
+        "answer": "B",
+        "explanation": "The sentiment analysis document result object contains a property named confidence_scores containing the positive, neutral, and negative decimals.\n\nsentiment_scores, get_scores(), and sentiment.confidence are not properties supported by the Azure Language SDK result schema.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/python/api/azure-ai-textanalytics/azure.ai.textanalytics.analyzesentimentresult"
+    },
+    {
+        "id": "109",
+        "answer": "D, E",
+        "explanation": "Providing clear feature insights maps to Transparency. Appointing an engineering review board to take ownership of mistakes maps to Accountability.\n\nFairness deals with demographic equality, inclusiveness with disability accessibility, and safety with preventing mechanical or operational harm.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "110",
+        "answer": "B",
+        "explanation": "Fairness requires that AI models perform equitably across different groups. Training on a single region's demographics causes performance disparities, violating fairness.\n\nPrivacy, transparency, and accountability do not directly target demographic parity.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "111",
+        "answer": "C",
+        "explanation": "Inclusiveness requires designing AI applications so that they are accessible to users of all abilities, including those with visual or auditory impairments.\n\nAuthentication maps to security, publishing weights maps to transparency, and storage limits relate to privacy.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "112",
+        "answer": "B",
+        "explanation": "Reliability and Safety dictates that AI systems should be robust, operate reliably in unexpected conditions, and fail-safe during hardware dropouts.\n\nFairness, transparency, and inclusiveness are not concerned with safe failover procedures.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "113",
+        "answer": "D",
+        "explanation": "Scanning personal emails without explicit consent and exposing private files represents a direct violation of user privacy and data security boundaries.\n\nInclusiveness, transparency, and accountability do not deal with personal data surveillance.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "114",
+        "answer": "C",
+        "explanation": "Providing understandable explanations for automated choices is a primary requirement of system explainability, which maps directly to Transparency.\n\nReliability, inclusiveness, and accountability do not target explainability directly.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "115",
+        "answer": "D",
+        "explanation": "HTTP 403 (Forbidden) means that the service refused the request, for example because network rules or a firewall block the client IP address or the resource is disabled.\n\nPayloads that are too large return other errors, such as HTTP 413. An invalid domain name causes a name resolution error. An incompatible Python version fails locally, before a request is sent.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/cognitive-services-virtual-networks"
+    },
+    {
+        "id": "116",
+        "answer": "A",
+        "explanation": "Object detection detects the category and provides coordinates (bounding boxes) of distinct objects within an image.\n\nClassification only labels the whole image. OCR reads print. Face analysis handles faces.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection"
+    },
+    {
+        "id": "117",
+        "answer": "D",
+        "explanation": "Azure Content Understanding has a prebuilt receipt analyzer that extracts fields such as merchant name, transaction date, and line items as structured data.\n\nSpatial analysis, face detection, and image classification do not extract text fields from receipt images.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/prebuilt-analyzers"
+    },
+    {
+        "id": "118",
+        "answer": "B, D, E",
+        "explanation": "Categorizing the whole image requires Image Classification. Tagging/counting fruits requires Object Detection. Reading tags requires OCR.\n\nFace analysis and spatial line crossing do not apply to orchard drone monitoring.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "119",
+        "answer": "A",
+        "explanation": "Key Phrase Extraction parses block strings to identify primary keywords and talking points representing core concepts.\n\nSentiment scores mood. NER extracts standard named values. PII flags confidential details.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/overview"
+    },
+    {
+        "id": "120",
+        "answer": "C",
+        "explanation": "Speech Translation takes spoken voice input and outputs translated text or speech directly.\n\nLanguage detection only lists codes. Text-to-speech outputs speech. Opinion mining identifies reviews sentiment.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+    },
+    {
+        "id": "121",
+        "answer": "C",
+        "explanation": "The Azure Language SDK analyze methods expect the documents parameter to be a list container of documents (or dict objects), even if it is a single text string.\n\nConverting to float matrices, changing clients, or using byte arrays does not resolve the input format list wrapping requirement.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/python/api/azure-ai-textanalytics/azure.ai.textanalytics.textanalyticsclient"
+    },
+    {
+        "id": "122",
+        "answer": "C",
+        "explanation": "Opinion Mining (a feature of Sentiment Analysis) links sentiments directly to target features or aspects (e.g. pizza, service) in text.\n\nNER extracts entities. Language detection finds language codes. PII masks personal metadata.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview"
+    },
+    {
+        "id": "123",
+        "answer": "C",
+        "explanation": "Setting the Temperature parameter to 0.0 forces the model to select the most probable token next in sequence, making outputs highly deterministic and consistent.\n\nTemperature 1.0 increases creativity. Top-p 1.0 evaluates all likely words. Removing system messages causes erratic behaviors.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "124",
+        "answer": "A",
+        "explanation": "The \"system\" role (or system prompt) establishes the behavioral instructions, rules, boundary guidelines, and persona constraints for the assistant.\n\nThe \"user\" is the client. The \"assistant\" is the model output container. The \"tool\" role returns function call outputs.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/chatgpt"
+    },
+    {
+        "id": "125",
+        "answer": "D",
+        "explanation": "When an LLM generates facts or narratives that are not supported by the input context or training data, it is called a Hallucination.\n\nTokenization breaks down strings. Overfitting is an ML training state. Context overflow occurs when input tokens exceed capacity.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/overview"
+    },
+    {
+        "id": "126",
+        "answer": "D",
+        "explanation": "Hate and Fairness filters analyze text inputs to identify and block discriminatory, slurring, or derogatory statements targeting protected classes.\n\nSexual, violence, and self-harm filters target different forms of abuse.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-severity-levels"
+    },
+    {
+        "id": "127",
+        "answer": "B",
+        "explanation": "Tokenization is the preprocessing step that parses string characters into word segments or sub-tokens and maps them to numerical IDs.\n\nIt is not a hashing process, vision coordinate system, or audio/video compression scheme.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+    },
+    {
+        "id": "128",
+        "answer": "D",
+        "explanation": "An application that uses an LLM to dynamically decide when to call tools (SQL, APIs) and evaluates loop iterations independently is a Single-Agent System.\n\nBatch jobs run scheduled scripts. Clustering is unsupervised grouping. Regression fits formulas.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "129",
+        "answer": "D",
+        "explanation": "The Context Window defines the maximum number of tokens a model can accept in a single request (input context + output context).\n\nTemperature is a value of variability. Bias is a metric, not a limit. Tool calling doesn't cap bulk token limits.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+    },
+    {
+        "id": "130",
+        "answer": "B",
+        "explanation": "Azure Content Understanding is a multimodal AI service designed to extract structured information from unstructured documents, images, and other formats using a unified approach.\n\nDocument Intelligence focuses on structured/semi-structured layouts. Speech transcribes audio. Video Indexer analyzes videos.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview"
+    },
+    {
+        "id": "131",
+        "answer": "A",
+        "explanation": "Tokenization splits text into sub-word pieces (tokens) that the model can process numerically. It does not map 1:1 with characters, layers, or latency.\n\nCharacters are not tokens (tokens are often ~4 characters in English). Neural layers are fixed architecture parameters.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+    },
+    {
+        "id": "132",
+        "answer": "B, D",
+        "explanation": "Inclusiveness focuses on making AI systems accessible and empowering for all users, including those with disabilities or diverse backgrounds.\n\nPublishing architecture relates to Transparency. Encrypting data relates to Privacy and Security.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "133",
+        "answer": "1-A, 2-B, 3-B, 4-A",
+        "explanation": "Fine-tuning alters model weights and requires labeled examples. RAG uses vector databases to inject dynamic data into the prompt without altering weights.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/fine-tuning/overview"
+    },
+    {
+        "id": "134",
+        "answer": "A",
+        "explanation": "Foundation Models (like the GPT models) are large models trained on vast unlabelled corpora that act as a versatile base for many different generative tasks.\n\nClustering, Regression, and Decision Trees are traditional, narrower machine learning architectures.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "135",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Adversarial testing and human fail-safes are core to Reliability and Safety. Renewable energy is a sustainability goal, not a core principle of Responsible AI safety mechanics.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "136",
+        "answer": "1-C, 2-C",
+        "explanation": "Prompt 1 provides examples before asking the model to complete the pattern (Few-shot). Prompt 2 asks for a direct translation without providing any examples (Zero-shot).\n\nChain-of-thought requires asking the model to \"think step-by-step\".",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "137",
+        "answer": "C",
+        "explanation": "Decreasing temperature makes the model more deterministic and focused, which is ideal for code generation where exact syntax and reliability are required.\n\nIncreasing temperature increases randomness. Frequency penalty penalizes repeated words. Lowering tokens cuts off the code.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "138",
+        "answer": "D",
+        "explanation": "Fairness ensures that AI systems do not exhibit bias or discriminate against individuals or demographic groups.\n\nAccountability relates to human oversight. Safety handles robustness. Privacy handles data protection.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-fairness-ml"
+    },
+    {
+        "id": "139",
+        "answer": "A, B, D",
+        "explanation": "LLMs natively support dialog, code generation, and summarization.\n\nLLMs cannot execute SQL directly (they can write it, but need an agent/tool to execute it). They do not update their foundational weights in real-time during chats (that requires fine-tuning).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/"
+    },
+    {
+        "id": "140",
+        "answer": "D",
+        "explanation": "Accountability ensures that humans maintain oversight and ultimate responsibility for the outcomes and actions of AI systems.\n\nFairness targets bias. Inclusiveness targets accessibility. Transparency targets explainability.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "141",
+        "answer": "C",
+        "explanation": "This is a classic prompt injection (jailbreak) attempt to bypass system guards. It is mitigated using robust system prompts and Azure AI Content Safety filters.\n\nData poisoning happens during training. Model inversion tries to extract training data. Token exhaustion is a DoS attack on compute.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields"
+    },
+    {
+        "id": "142",
+        "answer": "D",
+        "explanation": "Embeddings (or vectors) represent the semantic meaning of data as arrays of numbers in a high-dimensional space.\n\nSystem prompts are text instructions. Hyperparameters are model configurations. Tokens are pieces of words.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/embeddings"
+    },
+    {
+        "id": "143",
+        "answer": "1-B, 2-A, 3-A",
+        "explanation": "RAG does NOT retrain or update model weights; it simply retrieves data via vector search and injects it into the prompt payload at runtime.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "144",
+        "answer": "B",
+        "explanation": "Transparency involves making users aware they are interacting with AI and disclosing the system's limitations and potential for errors.\n\nPrivacy involves data protection. Inclusiveness involves accessibility. Fairness involves lack of bias.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "145",
+        "answer": "A",
+        "explanation": "NLP deals with the interaction between computers and human language, including translation, entity extraction, and sentiment analysis.\n\nComputer Vision processes images. Forecasting predicts future numbers. Reinforcement learning trains agents via rewards.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/training/modules/introduction-language/"
+    },
+    {
+        "id": "146",
+        "answer": "A",
+        "explanation": "Explicitly instructing the model to format its response in a specific data structure (like JSON) is called Format Specifying.\n\nIt does not ask for step-by-step reasoning (Chain-of-Thought) and it is not an adversarial injection.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "147",
+        "answer": "B, C",
+        "explanation": "In RAG with vector search, the user query must be vectorized using an embedding model so that it can be semantically matched against document chunks stored in a vector database.\n\nTranslation is not strictly required. Fine-tuning weights defeats the purpose of RAG.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "148",
+        "answer": "B",
+        "explanation": "Transparency requires AI systems to be explainable so users understand how and why a system makes its decisions.\n\nInclusiveness focuses on accessibility. Privacy protects data. Reliability ensures robustness.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "149",
+        "answer": "A",
+        "explanation": "Fine-tuning embeds knowledge into static weights, which become instantly outdated if the source data (like inventory) is highly dynamic. RAG or tool calling (querying the live database) is the correct approach.\n\nFine-tuning can handle text/tabular data. It does not reduce context windows, and it is widely used for text models.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "150",
+        "answer": "1-B, 2-A, 3-A",
+        "explanation": "Humans and organizations are always accountable for AI actions; liability cannot be passed to the algorithm itself.\n\nAI models are not legal entities and cannot hold liability.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "151",
+        "answer": "A",
+        "explanation": "Nucleus sampling (Top-P) restricts token selection to the most likely tokens that together make up the top_p probability mass. A low value like 0.1 makes it very strict/deterministic.\n\nIt does not ignore the top tokens, it exclusively USES them. It has nothing to do with output length or translation.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry/azureopenai/chat"
+    },
+    {
+        "id": "152",
+        "answer": "C",
+        "explanation": "Converting spoken audio into written text strings is Speech-to-Text (Transcription).\n\nSynthesis is text to audio. OCR is image to text. Translation is language to language.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text"
+    },
+    {
+        "id": "153",
+        "answer": "D",
+        "explanation": "Embeddings capture semantic meaning. Even though the words are completely different, the meaning is nearly identical, so their vectors will have a high cosine similarity (located close together).\n\nKeyword matching is traditional search. Vector databases do not reject sentences.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings"
+    },
+    {
+        "id": "154",
+        "answer": "C",
+        "explanation": "Raw base models are purely text-completion engines; they predict the next most likely text. If you give it a trivia question format, it often just continues the pattern of generating more trivia questions. It needs Instruction/Chat fine-tuning to act like an assistant.\n\nThis is a normal base model behavior, not a hallucination or context error.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "155",
+        "answer": "B, D",
+        "explanation": "Fairness can be mitigated by fixing data imbalances (pre-processing) or adjusting outcome thresholds (post-processing).\n\nEncrypting data does not remove bias (and prevents training). Deleting the test set prevents evaluation.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-fairness-ml"
+    },
+    {
+        "id": "156",
+        "answer": "C",
+        "explanation": "Finding specific objects in images or video and providing their spatial boundaries is Object Detection, a core Computer Vision workload.\n\nNER handles text. Anomaly detection flags outliers in data. Synthesis generates new media.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection-40"
+    },
+    {
+        "id": "157",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Agents use LLMs as reasoning engines to autonomously select tools and handle errors dynamically. They inherently rely on generative models to evaluate intent.\n\nStatement 2 is false because AI Agents require an LLM to provide the reasoning/decision-making capabilities.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "158",
+        "answer": "B",
+        "explanation": "This is a classic context grounding prompt designed to prevent hallucinations. Because the stock price is not in the source text, the model will follow the instruction and reply \"I do not know.\"\n\nThe model does not have live internet access unless configured as an agent. It won't error, and the prompt explicitly prevents hallucination.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "159",
+        "answer": "1-B, 2-A",
+        "explanation": "Inclusiveness targets accessibility (disabilities, impairments). Fairness targets equality and bias prevention (gender, race, location).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "160",
+        "answer": "D",
+        "explanation": "Native multimodal models encode different modalities (text, audio, vision) into a shared latent vector space, allowing the neural network to reason across them simultaneously without relying on separate transcription pipelines.\n\nUsing separate OCR/Speech services is a \"stitched\" or composite architecture, not a native multimodal model architecture.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/training/modules/introduction-computer-vision/"
+    },
+    {
+        "id": "161",
+        "answer": "C",
+        "explanation": "Implementing RBAC and transit encryption directly addresses system Security and protects data Privacy.\n\nReliability addresses model robustness. Accountability addresses oversight. Transparency addresses explainability.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "162",
+        "answer": "1-B, 2-A",
+        "explanation": "Groundedness checks if facts align with source data (no hallucinations). Fluency evaluates grammar and readability.\n\nCoherence checks if the text makes logical sense sequentially.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/general-purpose-evaluators"
+    },
+    {
+        "id": "163",
+        "answer": "C",
+        "explanation": "Tokens are sub-word units. Complex words can split into 2, 3, or more tokens. Thus, 1,000 words will exceed a 1,000 token limit.\n\n1 token != 1 word. Models do not auto-translate to compress inputs. Token limits throw errors, not infinite loops.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+    },
+    {
+        "id": "164",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Logging is crucial for audits (Yes) and RAG debugging (Yes). However, storing raw passwords/PII violates the Privacy and Security principle and compliance laws (No).\n\nDo not sacrifice Privacy for the sake of Accountability logs; sensitive data must be scrubbed.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "165",
+        "answer": "C",
+        "explanation": "The prompt enforces strict constraints: ONLY output the query, NO explanations, NO markdown formatting (like ```sql). The raw SQL string is the only correct output.\n\nAdding \"Sure!\" violates the NO explanations rule. Adding markdown violates the NO markdown rule.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "166",
+        "answer": "1-A, 2-B",
+        "explanation": "Text-based sentiment analysis is NLP. Audio-to-text conversion is Speech.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/"
+    },
+    {
+        "id": "167",
+        "answer": "C",
+        "explanation": "The Map-Reduce summarization pattern is standard for documents exceeding context windows: chunk the doc, summarize chunks, and summarize the results.\n\nTemperature does not change limits. Prompts cannot change hardware limits. Chat APIs accept text tokens, not raw embeddings.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+    },
+    {
+        "id": "168",
+        "answer": "B",
+        "explanation": "Model Alignment refers to steering AI systems towards intended goals, preferences, and ethical boundaries (making them safe and aligned with human values).\n\nEmbeddings and Vectorization are mathematical representations. Regression is a prediction algorithm.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "169",
+        "answer": "D",
+        "explanation": "Stop sequences act as a hard brake. The moment the model generates the specified string, it stops generating and returns the response.\n\nIt does not format, replace, or validate the input prompt.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry/azureopenai/chat"
+    },
+    {
+        "id": "170",
+        "answer": "C",
+        "explanation": "The explicit instructions preventing the bot from answering hacking questions were embedded directly in the system message (metaprompt), acting as a behavioral guardrail.\n\nWhile Content Safety might also block this, the scenario explicitly points to the system message configuration. RAG is for data retrieval. Data drift is an ML degradation issue.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "171",
+        "answer": "A",
+        "explanation": "Document Intelligence is an AI workload specifically designed to extract text, key-value pairs, and tables from structured/semi-structured documents.\n\nStandard Computer Vision handles generic images, not document table structures. NLP handles plain text, not document layouts.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview"
+    },
+    {
+        "id": "172",
+        "answer": "D",
+        "explanation": "The max_tokens parameter specifically caps the length of the generated output response.\n\nIt does not cap the input prompt (that is governed by the model's total context window limits). Newer models use max_completion_tokens instead of max_tokens.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry/azureopenai/chat"
+    },
+    {
+        "id": "173",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Historical data is often full of societal bias, so relying on it without auditing almost guarantees unfairness (No). Underrepresentation causes poor performance for those groups (Yes).\n\nHistorical data is not immune to bias.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-fairness-ml"
+    },
+    {
+        "id": "174",
+        "answer": "1-C, 2-B",
+        "explanation": "Asking the model to think step-by-step is Chain-of-Thought. Providing examples before asking for the answer is Few-shot.\n\nZero-shot provides no examples and no reasoning instructions.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering"
+    },
+    {
+        "id": "175",
+        "answer": "A",
+        "explanation": "Knowledge Mining uses AI to extract information from vast amounts of unstructured data and make it searchable (often via Foundry IQ (Azure AI Search)).\n\nRegression predicts numbers. Translation handles languages. Image classification tags single photos.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/training/modules/introduction-information-extraction/"
+    },
+    {
+        "id": "176",
+        "answer": "1-C, 2-A, 3-B",
+        "explanation": "Prompt = Input. Completion = Output. Token = Unit of compute/text.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/prompt-engineering-dotnet"
+    },
+    {
+        "id": "177",
+        "answer": "D",
+        "explanation": "Designing systems that accommodate all users, including those with physical impairments or disabilities, is the core of Inclusiveness.\n\nIt does not primarily address auditing (Accountability), robustness against attacks (Reliability), or data protection (Privacy).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "178",
+        "answer": "A",
+        "explanation": "Creating novel content (text, images, code) that did not previously exist is the defining characteristic of Generative AI.\n\nClassification categorizes existing data. Detection finds existing objects. Mining extracts existing information.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/"
+    },
+    {
+        "id": "179",
+        "answer": "B",
+        "explanation": "Assigning the model a specific role or character (e.g., \"expert Python developer\") is known as Persona Adoption.\n\nIt doesn't ask for step-by-step (CoT), it doesn't provide examples (Few-shot), and it doesn't dictate a JSON/XML format.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "180",
+        "answer": "C, D",
+        "explanation": "Transformers rely on Self-Attention and can process tokens in parallel, which makes them highly scalable compared to older architectures.\n\nRNNs use sequential memory loops (which are slow). Max-pooling is used in CNNs for images.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/how-genai-and-llms-work"
+    },
+    {
+        "id": "181",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Governance boards = Accountability. Publishing limitations = Transparency. AI models cannot automatically explain their own weights; Accountability is about human oversight.\n\nDo not confuse the human responsibility (Accountability) with system explainability (Transparency).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "182",
+        "answer": "1-B, 2-A",
+        "explanation": "Small, static data easily fits in a prompt context window. Massive, dynamic data requires a RAG setup to retrieve only the relevant chunks.\n\n10,000 pages will not fit in most prompts. Fine-tuning is bad for dynamic hourly data.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation"
+    },
+    {
+        "id": "183",
+        "answer": "B",
+        "explanation": "Reliability and Safety ensures models perform robustly and safely under varying, unexpected, and hostile conditions.\n\nTransparency is about explainability. Fairness is about bias. Inclusiveness is about accessibility.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai"
+    },
+    {
+        "id": "184",
+        "answer": "B",
+        "explanation": "This is classic representational bias, where the training data does not accurately reflect the diversity of the real-world population the model will serve.\n\nAutomation bias is when humans trust the AI too much. Confirmation bias is a human psychological trait.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-fairness-ml"
+    },
+    {
+        "id": "185",
+        "answer": "C",
+        "explanation": "In Generative AI text processing, tokens are the fundamental units of data (fragments of words) mapped to integers.\n\nDo not confuse NLP tokens with security authentication tokens (API keys) or networking terms.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/dotnet/ai/conceptual/understanding-tokens"
+    },
+    {
+        "id": "186",
+        "answer": "C",
+        "explanation": "Connections in Microsoft Foundry are used to securely store authentication credentials (API keys, connection strings) for external resources so they can be referenced safely by your AI tools and agents.\n\nDeployments host models. Indexes store vectors for RAG. Compute Sessions run code.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add"
+    },
+    {
+        "id": "187",
+        "answer": "1-C, 2-A",
+        "explanation": "Tags return lists of keywords. Caption generates a natural language sentence. Objects return bounding boxes.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/call-analyze-image-40"
+    },
+    {
+        "id": "188",
+        "answer": "B",
+        "explanation": "Provisioned throughput reserves a set amount of model processing capacity, measured in PTUs. You pay for the PTUs you deploy, by the hour or through a discounted Azure reservation, instead of paying for each token.\n\nGlobal Standard and Data Zone Standard both charge per token and differ in where data is processed. A Consumption plan is an Azure Functions hosting plan, not a model deployment type.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput"
+    },
+    {
+        "id": "189",
+        "answer": "B",
+        "explanation": "Azure provides specific prebuilt models for common documents like Health Insurance Cards, W-2s, Invoices, and Receipts. Using a prebuilt model is cheaper and faster than training a custom one.\n\nInvoices look for tax/totals. Custom training is unnecessary overhead. Read API only gets raw text, not structured fields.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/health-insurance-card"
+    },
+    {
+        "id": "190",
+        "answer": "1-B, 2-A, 3-C",
+        "explanation": "TTS reads text aloud. Speech Translation converts audio in one language to text/audio in another. STT converts audio to text in the same language.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview"
+    },
+    {
+        "id": "191",
+        "answer": "C",
+        "explanation": "PII handles standard sensitive data out-of-the-box (redacting names/IDs). Custom NER is required for highly specialized, domain-specific entities (like experimental drugs).\n\nKey Phrase does not categorize. Classification applies to the whole document, not specific words. CLU is for chatbots (intents).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "192",
+        "answer": "1-C, 2-C",
+        "explanation": "Jailbreak detection catches prompt injections. Protected material detection catches copyrighted text/code generation.\n\nHate filters catch offensive language.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/protected-material"
+    },
+    {
+        "id": "193",
+        "answer": "D",
+        "explanation": "A Microsoft Foundry resource provides the central governance boundary for networking, security, model deployments, and billing. Projects are created inside it so that each team can work in isolation.\n\nContainers and blobs belong to Azure Storage. A subscription sits above resources, not below a workspace. Hub-based projects exist only in the Foundry (classic) experience.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "194",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Face detection (finding a face) is generally available. Facial recognition (identifying WHO the face belongs to) is restricted under Microsoft's Responsible AI Limited Access policy. Azure does not provide a global celebrity database for public cross-referencing.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/face/transparency-note"
+    },
+    {
+        "id": "195",
+        "answer": "D",
+        "explanation": "Embedding models do not return text; they return a vector, which is an array of floating-point numbers representing the semantic meaning of the input.\n\nSummaries come from chat completion models. SQL comes from code models. Images come from image-generation models.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings"
+    },
+    {
+        "id": "196",
+        "answer": "C",
+        "explanation": "Custom voice allows you to train a highly realistic, synthetic text-to-speech voice using audio samples of a specific person.\n\nTranslation changes languages. Keyword recognition wakes up devices. Personalizer was a recommendation service, not a voice feature.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/custom-neural-voice"
+    },
+    {
+        "id": "197",
+        "answer": "1-A, 2-B",
+        "explanation": "The Model Catalog hosts models from various providers. Llama is Meta. GPT is OpenAI.\n\nMistral provides the Mistral/Mixtral models.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview"
+    },
+    {
+        "id": "198",
+        "answer": "D",
+        "explanation": "The model does NOT execute code itself. It returns a JSON object telling your client application which tool to run and what arguments to pass. Your code runs the tool and sends the result back to the model.\n\nModels do not execute code natively. It does not output raw code for the user to copy. Tool calling does not require fine-tuning.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/function-calling"
+    },
+    {
+        "id": "199",
+        "answer": "A",
+        "explanation": "Text Analytics for Health is a specialized prebuilt feature of Azure Language designed specifically for medical data, ontologies, and relation extraction.\n\nWhile Custom NER could technically be trained to do this, using the prebuilt Health container is the correct architectural choice. Key phrases and CLU do not map to medical ontologies.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/text-analytics-for-health/overview"
+    },
+    {
+        "id": "200",
+        "answer": "C",
+        "explanation": "System messages are the primary way to enforce strict formatting constraints (like disabling markdown) on chat models.\n\nTemperature and frequency penalty do not guarantee formatting removal. Embeddings models do not generate code.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "201",
+        "answer": "A",
+        "explanation": "The Batch Transcription API is designed to asynchronously transcribe large volumes of pre-recorded audio stored in Azure (like Blob Storage) at high throughput.\n\nReal-time is for live streaming audio. TTS is for generating audio. Keyword is for wake words.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription"
+    },
+    {
+        "id": "202",
+        "answer": "1-B, 2-A, 3-A",
+        "explanation": "The Read API is highly capable of reading BOTH printed and handwritten text. It supports multi-page PDFs and provides bounding box coordinates for all extracted text.\n\nDo not assume OCR is limited to printed text; modern deep-learning OCR excels at handwriting.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-ocr"
+    },
+    {
+        "id": "203",
+        "answer": "1-B, 2-C",
+        "explanation": "Sentiment Analysis provides an overall document label (Mixed, since it has strong positive and negative elements) and individual sentence scores (food = positive, waiter = negative).\n\nIt will not be purely Positive or Negative overall.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/how-to/call-api"
+    },
+    {
+        "id": "204",
+        "answer": "A, C",
+        "explanation": "Azure OpenAI provides models created by OpenAI, such as the GPT-5 family for text and reasoning and the GPT-image family for image generation.\n\nLlama comes from Meta and Stable Diffusion comes from Stability AI, so neither is an Azure OpenAI model.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "205",
+        "answer": "A",
+        "explanation": "Pronunciation Assessment evaluates speech pronunciation and gives educators/learners feedback on accuracy, fluency, and completeness.\n\nCNV generates voices. Translation changes languages. Speaker Recognition identifies WHO is speaking.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment"
+    },
+    {
+        "id": "206",
+        "answer": "A",
+        "explanation": "Custom Blocklists allow organizations to define specific exact-match strings (like competitor names, proprietary terms, or specific profanities) that the API will immediately block.\n\nFine-tuning is the wrong tool for basic string blocking. Protected material is for copyrights, not custom strings.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/how-to/use-blocklist"
+    },
+    {
+        "id": "207",
+        "answer": "1-A, 2-B",
+        "explanation": "Language Detection identifies the locale/language of the text. Key Phrase extraction automatically pulls out main talking points without custom training.\n\nCustom classification requires training data.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "208",
+        "answer": "C",
+        "explanation": "GPT-image-2 is an OpenAI image-generation model that creates images from text prompts and is available through Azure OpenAI.\n\nGPT-4o accepts text and images and responds with text. Embedding models return vectors. Whisper transcribes audio.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "209",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Doc Intel processes PDFs, JPEGs, PNGs, and TIFFs. It does NOT process video files; for video, use a service such as Azure Content Understanding.\n\nVideo is not supported by Document Intelligence.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview"
+    },
+    {
+        "id": "210",
+        "answer": "D",
+        "explanation": "Image Captioning uses AI to generate a natural language sentence describing the visual content of an image.\n\nObject detection gives bounding boxes, not sentences. OCR reads text. Spatial analysis tracks movement.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview-image-analysis"
+    },
+    {
+        "id": "211",
+        "answer": "D",
+        "explanation": "The Code Interpreter tool allows an LLM agent to write and execute Python code in a secure sandboxed environment to solve math problems, process files, and generate charts.\n\nBing search finds web data. AI search finds enterprise data. Prompt Flow orchestrates.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/code-interpreter"
+    },
+    {
+        "id": "212",
+        "answer": "C",
+        "explanation": "Custom Keyword Recognition allows developers to create custom wake words that run locally on devices to trigger cloud interactions.\n\nStandard STT would require always streaming audio to the cloud. Speaker ID identifies WHO said it. Pronunciation grades speech.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/keyword-recognition-overview"
+    },
+    {
+        "id": "213",
+        "answer": "1-A, 2-A, 3-B",
+        "explanation": "Prompts and completions are not used to train foundation models. Global deployments may process prompts in any geography where the model is deployed, but data at rest stays in the geography of the resource.\n\nMicrosoft does not have unrestricted access to prompts. Abuse monitoring is mainly automated, and human review is limited to samples that are flagged as potential abuse.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy"
+    },
+    {
+        "id": "214",
+        "answer": "A",
+        "explanation": "Document Intelligence relies heavily on Optical Character Recognition (OCR) to extract the raw text from images and PDFs before applying structural analysis models.\n\nSTT and TTS are audio. GPT is for text generation/understanding, not raw image extraction.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/read"
+    },
+    {
+        "id": "215",
+        "answer": "C",
+        "explanation": "Custom key connections allow you to store generic API keys and endpoints for third-party or internal services that do not have a dedicated Azure resource type.\n\nThe other options are specifically for linking Microsoft/Azure resources.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add"
+    },
+    {
+        "id": "216",
+        "answer": "A",
+        "explanation": "SSML is an XML-based markup language specifically designed to provide fine-grained control over Text-to-Speech generation (pauses, pitch, emphasis).\n\nWhile SSML is based on XML, the specific standard is SSML. HTML and JSON do not control speech.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup"
+    },
+    {
+        "id": "217",
+        "answer": "A",
+        "explanation": "The unified v4.0 endpoint uses the `features` query string parameter to allow you to select exactly which analysis modules you want to run in a single request.\n\nYou no longer need to make separate requests. It is not an HTTP header, and it does not force you to run all features.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/how-to/call-analyze-image-40"
+    },
+    {
+        "id": "218",
+        "answer": "C",
+        "explanation": "NER identifies entities and maps them to predefined categories like Person, Location, Organization, and DateTime.\n\nIt does not do sentiment (Positive/Negative) or generic keywords.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/overview"
+    },
+    {
+        "id": "219",
+        "answer": "D",
+        "explanation": "Azure OpenAI has native, built-in integration with Azure AI Content Safety, which automatically evaluates both the inbound prompt and the outbound completion against safety policies.\n\nYou do not need to write custom code or use a standalone service for basic text filtering in Azure OpenAI.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+    },
+    {
+        "id": "220",
+        "answer": "C",
+        "explanation": "Deploying a model makes it available for inference through a secure REST API endpoint.\n\nIt does not download weights, auto-train, or lock the model globally.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models"
+    },
+    {
+        "id": "221",
+        "answer": "D",
+        "explanation": "Language Identification listens to the audio and determines which language is being spoken.\n\nSpeaker Identification determines WHO is speaking, not WHAT language.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+    },
+    {
+        "id": "222",
+        "answer": "1-B, 2-A",
+        "explanation": "Azure Translator is for text. Azure Speech Translation is for audio.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+    },
+    {
+        "id": "223",
+        "answer": "D",
+        "explanation": "The Read model is the foundational OCR layer. It is the cheapest and fastest because it only extracts lines and words, ignoring complex structure like tables. If you don't need table structure, use Read.\n\nLayout extracts tables/structure (slower/more expensive). Invoice looks for specific fields. Custom requires training.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/read"
+    },
+    {
+        "id": "224",
+        "answer": "1-A, 2-A",
+        "explanation": "Managed Identities eliminate the need for API keys. The app assumes the identity, which is then granted the specific RBAC role (Cognitive Services OpenAI User) on the Azure OpenAI resource.\n\nSAS tokens are for storage. Owner role violates least privilege. Storage roles do not grant AI access.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/configure-entra-id"
+    },
+    {
+        "id": "225",
+        "answer": "A, D, E",
+        "explanation": "The PII service comes pre-trained to detect standard sensitive entities like financial data (credit cards), government IDs (SSNs), and personal contact info (emails, phone numbers).\n\nIt does not understand proprietary code or local network architectures.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/concepts/entity-categories"
+    },
+    {
+        "id": "226",
+        "answer": "D",
+        "explanation": "Neural voices are powered by deep neural networks and provide highly natural, human-like prosody and intonation.\n\nStandard voices are the older, more robotic-sounding legacy voices (now retired).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech"
+    },
+    {
+        "id": "227",
+        "answer": "A",
+        "explanation": "Every API response from Azure OpenAI includes a `usage` JSON object that details the `prompt_tokens`, `completion_tokens`, and `total_tokens` for that specific request.\n\n`len()` counts characters, not tokens. Cost Management is delayed and aggregated, not per-request.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry/azureopenai/chat"
+    },
+    {
+        "id": "228",
+        "answer": "1-B, 2-C",
+        "explanation": "Playgrounds offer interactive testing. Benchmarks offer standardized, objective metric comparisons.\n\nPrompt flow is for building workflows, not just comparing models.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-benchmarks"
+    },
+    {
+        "id": "229",
+        "answer": "C",
+        "explanation": "Azure AI Content Safety is integrated directly into Azure OpenAI to filter and block harmful prompts and completions (like self-harm, hate, violence).\n\nEntra ID handles user login. Key Vault handles secrets. AI search handles RAG retrieval.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+    },
+    {
+        "id": "230",
+        "answer": "1-C, 2-B, 3-A",
+        "explanation": "Code Interpreter runs Python. File Search executes RAG/Vector searches. Function Calling integrates with external APIs/Logic.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/function-calling"
+    },
+    {
+        "id": "231",
+        "answer": "C",
+        "explanation": "The standard OpenAI API structure places the response text inside the `content` property of the `message` object, which is the first item in the `choices` array.\n\nThe other options are made up or point to different data (like token usage).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/chatgpt"
+    },
+    {
+        "id": "232",
+        "answer": "B",
+        "explanation": "A deployed multimodal model is required because the app must process more than one input type (speech and image content) and generate a response.\n\nAn embedding model creates vector representations. An image generation model creates images from prompts. Prompt Shield helps detect prompt attacks, not process multimodal input.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "233",
+        "answer": "B",
+        "explanation": "A deployed multimodal model can process image input and generate a natural-language response about the visual content.\n\nAn image-generation model creates or edits images. A speech-to-text model transcribes audio. A text-embedding model creates vector representations.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "234",
+        "answer": "1-B, 2-A, 3-A",
+        "explanation": "Azure Content Understanding can process multiple media types (images, audio, video). An analyzer defines how content is processed and structured.\n\nThe enableOcr setting applies specifically to document text extraction, while audio and video transcription utilize audiovisual analysis capabilities rather than OCR.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "235",
+        "answer": "C",
+        "explanation": "Visual details about the subject, setting, and style help the image-generation model produce an output that matches the intended appearance.\n\nA simple list of objects gives limited guidance. Extracted labels describe existing images. Deployment name and image size are configuration details rather than prompt content.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "236",
+        "answer": "C",
+        "explanation": "In the Responses API, one user message can hold several content parts. Use an input_text part for the instruction and one input_image part for each image, with the URL in its image_url field.\n\nA content part of type image_url belongs to the Chat Completions API. An image-generation endpoint creates images instead of comparing them. URLs placed inside an input_text value are treated as plain text.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses"
+    },
+    {
+        "id": "237",
+        "answer": "D",
+        "explanation": "Azure Content Understanding is designed to process various media, including images, audio recordings, and videos, to extract rich metadata and structure.\n\nDocument Intelligence focuses on documents. Azure Language is for text. Custom Vision is for image classification/object detection, not audio/video transcription.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview"
+    },
+    {
+        "id": "238",
+        "answer": "D",
+        "explanation": "Text-embedding models create vector representations of text, which are used to perform semantic searches by comparing the mathematical distance between concepts.\n\nMultimodal models process multiple inputs. Image generation creates images. Speech-to-text transcribes audio. None of these are used primarily to create vector indexes for semantic search.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/embeddings"
+    },
+    {
+        "id": "239",
+        "answer": "A",
+        "explanation": "Model deployment names and image sizes are configuration details managed via API parameters, rather than visual details to be included in the prompt text itself.\n\nModels can produce various sizes, but dimensions are not specified in cm. The deployment name is also an API parameter, not prompt text.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "240",
+        "answer": "A",
+        "explanation": "A Content Understanding analyzer defines the content type, extraction settings (what to pull out), and the resulting output structure.\n\nIt does not manage RBAC, vector embeddings, or hardware clusters directly.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "241",
+        "answer": "C",
+        "explanation": "A standard deployment creates a named model deployment that can be assigned a custom guardrail and is billed per token.\n\nInstant access does not create a deployment, so you cannot assign a custom guardrail to an individual model. Managed compute is billed for virtual machine hours and is meant for open-source and custom models. A provisioned deployment is billed for reserved throughput, not per token.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/instant-models"
+    },
+    {
+        "id": "242",
+        "answer": "D",
+        "explanation": "Calling get_openai_client() on the AIProjectClient returns an authenticated OpenAI client for the project. The app uses that client to send prompts to a deployed model.\n\nThe other options are not methods for creating a chat client.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview"
+    },
+    {
+        "id": "243",
+        "answer": "B",
+        "explanation": "The app should base64-encode the WAV file as input_audio and request both text and audio modalities so the model can process the spoken input and return both formats.\n\nPassing only the file name does not send the audio data. Sending encoded audio as text does not identify it as audio input. Requesting only text modality will not return an audio response.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/audio-completions-quickstart"
+    },
+    {
+        "id": "244",
+        "answer": "C",
+        "explanation": "An Azure Content Understanding image analyzer with a field schema is required to extract structured fields (like brands, counts, condition) from still images of shelves.\n\nA document analyzer is for document layouts. Content Safety is for moderation. Basic Image Analysis OCR extracts raw text but does not map it to custom structured field schemas easily without an analyzer.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/image/overview"
+    },
+    {
+        "id": "245",
+        "answer": "C",
+        "explanation": "Instant access lets you call a supported model by name without a deployment, and it uses default guardrails. To assign a custom guardrail to a specific model, create a deployment.\n\nInstant access does not require provisioned throughput, is not limited to text-only models, and does not delete models after 24 hours.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/instant-models"
+    },
+    {
+        "id": "246",
+        "answer": "C",
+        "explanation": "Using a classify schema field allows the analyzer to evaluate the image and assign a structured category value based on predefined classes.\n\nExtract pulls raw text. Translate changes language. Summarize condenses text. Classify assigns categories.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "247",
+        "answer": "C",
+        "explanation": "AIProjectClient connects to the Foundry project endpoint. Its get_openai_client() method returns an authenticated OpenAI client that sends the chat prompts.\n\nAzureOpenAI is a client class in the OpenAI SDK that connects to an Azure OpenAI endpoint. ModelDeployer and ChatCompletionRequest are not Foundry SDK clients.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview"
+    },
+    {
+        "id": "248",
+        "answer": "C",
+        "explanation": "Document analyzers specialize in forms, invoices, and structured text layouts. Real-world scene photographs (like store shelves) require an image analyzer.\n\nDocument analyzers do support custom schemas. They process color, and do not strictly require manual review.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/image/overview"
+    },
+    {
+        "id": "249",
+        "answer": "A",
+        "explanation": "The recognize_entities method extracts named entities like people, locations, and organizations, providing both the text and its category.\n\nextract_key_phrases extracts main concepts, not categorized entities. analyze_sentiment returns emotional tone. recognize_linked_entities returns links to external knowledge bases rather than just general categories.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/named-entity-recognition/overview"
+    },
+    {
+        "id": "250",
+        "answer": "1-A, 2-B, 3-B",
+        "explanation": "The tool catalog is used to discover and add tools. Built-in tools do not require hosting external code. An agent's behavior is defined by its instructions, not just the model selected.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "251",
+        "answer": "A",
+        "explanation": "The Chat playground provides a UI to submit prompts and view responses from deployed models without writing code.\n\nModel catalog is for finding models. Build > Models is for managing deployments. Monitoring metrics is for reviewing operational data.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/concept-playgrounds"
+    },
+    {
+        "id": "252",
+        "answer": "D",
+        "explanation": "To route requests to a specific existing agent in your project, you must pass the agent_reference when calling the API, rather than treating the agent as a base model.\n\nAgents are not passed in the \"model\" parameter. Ephemeral agents are created dynamically and aren't \"existing\" project agents. Embeddings are unrelated to sending a chat message to an agent.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "253",
+        "answer": "1-A, 2-B, 3-B",
+        "explanation": "The API supports multimodal requests (text+image). Images can be passed via URL OR base64-encoding. The model parameter must be the deployment name, not the base model name.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses"
+    },
+    {
+        "id": "254",
+        "answer": "B",
+        "explanation": "extract_key_phrases identifies the main talking points and concepts in a document.\n\nrecognize_entities categorizes entities (people, places). recognize_linked_entities provides external URLs. analyze_sentiment provides emotional tone.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/overview"
+    },
+    {
+        "id": "255",
+        "answer": "A",
+        "explanation": "recognize_linked_entities extracts entities and provides a URL to a known knowledge base (like Wikipedia) for disambiguation and more information.\n\nrecognize_entities just provides the category (e.g., Person). The others do not provide entity extraction or links.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/entity-linking/overview"
+    },
+    {
+        "id": "256",
+        "answer": "D",
+        "explanation": "The instructions (or system prompt) dictate the persona, tone, rules, and overall behavior of the agent.\n\nThe model provides the intelligence but not the specific persona rules. Tools provide capabilities (like searching the web). The deployment name is just an identifier.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "257",
+        "answer": "B",
+        "explanation": "Built-in tools are managed by the platform, meaning developers do not have to write, host, or maintain the code that executes the tool's logic.\n\nIt does not switch models, override instructions, or run on the client-side.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "258",
+        "answer": "B",
+        "explanation": "The Build > Models section is used to manage active model deployments, view their endpoint URLs, and adjust settings.\n\nThe Model catalog is for browsing available base models. Chat playground is for testing prompts. Project settings generally handles broader workspace configuration.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/navigate-from-classic"
+    },
+    {
+        "id": "259",
+        "answer": "C",
+        "explanation": "The Model catalog acts as a hub to discover, compare, and select from various foundational models (like GPT and Llama models) before deploying them.\n\nChat playground requires an already deployed model. Build > Models manages existing deployments.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview"
+    },
+    {
+        "id": "260",
+        "answer": "D",
+        "explanation": "In SDK requests, the \"model\" parameter is strictly for the underlying LLM deployment. To route a request to an agent, you must use the specific agent reference/ID parameter designed for agent interactions.\n\nCase sensitivity is not the root issue. You do not delete the model deployment. Agents can be called via SDK, not just the catalog UI.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "261",
+        "answer": "B",
+        "explanation": "Ephemeral agents created in code are temporary and do not create permanent agent resources in the Foundry project dashboard.\n\nThey do not override project agents, they definitely use foundational models, and they are not published to the catalog.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+    },
+    {
+        "id": "262",
+        "answer": "C",
+        "explanation": "The API accepts base64-encoded strings for local files, wrapping them in a data URI format in the image_url field of an input_image content part.\n\nThe API cannot read local file paths. Zipping and uploading manually does not work for an automated app. The API does accept local files via base64, so it's not impossible.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses"
+    },
+    {
+        "id": "263",
+        "answer": "B",
+        "explanation": "When using the Azure OpenAI endpoints via the SDK, the `model` parameter must match the specific deployment name chosen during setup (\"gpt-4o-custom-deploy\"), not the base foundational model name.\n\nUsing the base model name (\"gpt-4o\") will result in a resource not found error. Project ID and agent reference are not used for the model parameter.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/chatgpt"
+    },
+    {
+        "id": "264",
+        "answer": "A",
+        "explanation": "Sentiment analysis is specifically designed to evaluate text and return sentiment labels along with confidence scores for positive, neutral, and negative sentiment.\n\nKey phrase extraction finds main points. Language detection identifies the language (e.g., English). PII detection finds and redacts personal information.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/how-to/call-api"
+    },
+    {
+        "id": "265",
+        "answer": "B",
+        "explanation": "A system message is used to guide the model's role, response style, and behavioral boundaries for a generative AI app.\n\nIt does not change model training data, evaluate responses after they are generated, or replace actual safety controls (like Content Safety).",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "266",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Image models create net-new images from natural language. You can filter the model catalog by inference task (like text-to-image).\n\nImage models generate new images using neural networks; they do not retrieve them from a curated catalog of existing images.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview"
+    },
+    {
+        "id": "267",
+        "answer": "C",
+        "explanation": "Image-to-image editing is correct because the app starts with an existing image and uses a text prompt to create a new image based on it.\n\nObject detection identifies objects in an image. Text embedding creates vector representations of text. Text-to-image generation creates an image solely from a prompt without an existing source image.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "268",
+        "answer": "B",
+        "explanation": "Personally Identifiable Information (PII) detection identifies, categorizes, and redacts sensitive information in text.\n\nKey phrase extraction finds main points. NER identifies entities but isn't specialized for redaction. Content Moderation looks for harmful content, not just general PII.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "269",
+        "answer": "D",
+        "explanation": "System messages act as context for the current inference request. They do not alter training data or modify model weights.\n\nModels do not fine-tune themselves automatically on system prompts, nor do their weights change temporarily. The weights remain static.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "270",
+        "answer": "B",
+        "explanation": "System messages are susceptible to prompt injection and jailbreaks. Dedicated safety controls (Content Safety) operate independently to filter inputs/outputs.\n\nSystem messages can process those words and apply to all turns. Content Safety can be configured/disabled depending on the service level, though it is highly recommended.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/system-message"
+    },
+    {
+        "id": "271",
+        "answer": "B",
+        "explanation": "Text-to-image takes only text. Image-to-image editing requires a source image in addition to the text prompt to guide the transformation.\n\nBoth use image generation capabilities, not text-embeddings or object detection. The payloads differ because one includes an image file.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "272",
+        "answer": "A",
+        "explanation": "Object detection models identify specific items or anomalies within an image and return their precise bounding box coordinates.\n\nImage editing and generation create images. OCR extracts text. None of these provide bounding boxes for physical objects/defects.",
+        "source": "akashp18/ai901-exam-simulator",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/concept-object-detection-40"
+    }
+]

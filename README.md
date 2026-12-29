@@ -2,7 +2,6 @@
 
 ![Azure](https://img.shields.io/badge/Azure-Certification-0078D4.svg)
 ![Questions](https://img.shields.io/badge/questions-1582-informational.svg)
-
 [![AZ-900](https://img.shields.io/badge/AZ--900-Fundamentals-success.svg)](./AZ-900/QUESTIONS.md)
 [![AI-901](https://img.shields.io/badge/AI--901-Fundamentals-success.svg)](./AI-901/QUESTIONS.md)
 [![AZ-104](https://img.shields.io/badge/AZ--104-Associate-blueviolet.svg)](./AZ-104/QUESTIONS.md)

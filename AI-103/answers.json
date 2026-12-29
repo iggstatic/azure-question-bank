@@ -1,0 +1,2082 @@
+[
+    {
+        "id": "1",
+        "answer": "1-C, 2-A, 3-D, 4-B",
+        "explanation": "Choose the smallest sufficient model: SLMs fit constrained devices, capable LLMs fit complex reasoning, multimodal models consume images, and embedding models produce vectors.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "2",
+        "answer": "1-C, 2-A, 3-B, 4-D",
+        "explanation": "Standard is low-friction for variable demand, provisioned reserves predictable capacity, managed compute hosts open-source models on dedicated GPUs, and batch is optimized for offline jobs.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "3",
+        "answer": "1-A, 2-A, 3-B, 4-B",
+        "explanation": "Global and data-zone names describe processing scope. Standard is pay per token; provisioned throughput reserves capacity and is billed by provisioned units over time.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "4",
+        "answer": "C",
+        "explanation": "429 indicates throttling or exhausted capacity. Respect retry guidance with bounded backoff and jitter, and then address quota, capacity, or traffic shaping.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput"
+    },
+    {
+        "id": "5",
+        "answer": "B",
+        "explanation": "Managed identity removes stored credentials. DefaultAzureCredential selects it in Azure, and RBAC should grant only the data-plane permissions the workload needs.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "6",
+        "answer": "C, D, E",
+        "explanation": "Prompt Shields detects prompt attacks, the text/image analyzers classify harm categories, and task adherence evaluates whether an agent's tool behavior aligns with the interaction.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "7",
+        "answer": "B, D, E",
+        "explanation": "Model identity, tool execution details, and retrieval provenance explain what inputs and operations produced an outcome. UI details do not reproduce the agent decision path.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
+    },
+    {
+        "id": "8",
+        "answer": "A, B, C, D",
+        "explanation": "A production view needs quality, retrieval, safety, and operational signals. Together they separate model problems from poor evidence, safety incidents, and capacity or latency issues.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation"
+    },
+    {
+        "id": "9",
+        "answer": "B",
+        "explanation": "Versioned configuration, repeatable deployment, evaluation gates, and controlled promotion make changes testable and reversible before they affect production users.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation"
+    },
+    {
+        "id": "10",
+        "answer": "D",
+        "explanation": "Clear semantics and a constrained schema help the model form valid calls. The application must still validate and authorize arguments before execution.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "11",
+        "answer": "A, B, E, C, D",
+        "explanation": "The app supplies schemas, validates the model's requested call, executes only after authorization, returns the correlated output, and lets the model compose the user-facing answer.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "12",
+        "answer": "1-C, 2-B, 3-A",
+        "explanation": "Sequential is a fixed pipeline, group chat supports dynamic expert handoff, and human-in-the-loop pauses for input or approval.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "13",
+        "answer": "D",
+        "explanation": "Group chat supports context-driven transfer among specialists. Clear roles, routing rules, limits, and termination criteria keep the orchestration bounded and traceable.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "14",
+        "answer": "A, B, C",
+        "explanation": "Useful chunks, relevant evidence with provenance, and an explicit evidence-only/abstain policy improve grounding. Scores without passages give the model nothing to ground on.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "15",
+        "answer": "A",
+        "explanation": "Low randomness and schema-constrained output support deterministic extraction. The application should also validate the returned structure.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "16",
+        "answer": "A, B, E",
+        "explanation": "Groundedness targets unsupported claims, relevance targets alignment with the question, and safety evaluators target harmful content or behavior.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators"
+    },
+    {
+        "id": "17",
+        "answer": "B",
+        "explanation": "Correlated spans reveal where time is spent across model inference, retrieval, orchestration, and tools. A single final timestamp cannot provide a breakdown.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
+    },
+    {
+        "id": "18",
+        "answer": "D",
+        "explanation": "A bounded routing policy combines lower-cost models and deterministic rules for simple work with a capable fallback for complex or low-confidence cases.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "19",
+        "answer": "B",
+        "explanation": "A bounded draft-critique-revise loop can improve output while controlling cost and runaway behavior. Use explicit evaluation criteria and a deterministic stopping rule.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "20",
+        "answer": "D",
+        "explanation": "The project endpoint identifies the Foundry project API surface, and a Microsoft Entra token credential such as DefaultAzureCredential provides keyless authentication.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "21",
+        "answer": "A",
+        "explanation": "A conversation maintains state across turns for one session. Cross-user global prompts would mix data, while deployments and masks do not store dialog context.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "22",
+        "answer": "1-A, 2-A, 3-B, 4-A",
+        "explanation": "Approval boundaries, untrusted-output handling, server-side validation, and least privilege reduce agent risk. Broad Owner access violates least privilege.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "23",
+        "answer": "A, B, C",
+        "explanation": "Right-sizing models, reducing unnecessary tokens, and measuring usage lower cost while preserving behavior. Duplicating calls and maximum outputs increase spend.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "24",
+        "answer": "D",
+        "explanation": "Structured output with a declared schema is more reliable than parsing prose. Application validation remains necessary before the object is trusted downstream.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "25",
+        "answer": "C",
+        "explanation": "Inpainting uses a source image plus a mask to identify the region that may change, guided by the prompt. Unmasked content is intended to remain stable.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "26",
+        "answer": "1-A, 2-A, 3-A, 4-B",
+        "explanation": "Text/reference-guided generation and video editing are visual-generation tasks. Live speech translation belongs to Azure Speech capabilities.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "27",
+        "answer": "C",
+        "explanation": "A multimodal model can reason over the image and question together. Requiring visible evidence reduces unsupported conclusions.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "28",
+        "answer": "C",
+        "explanation": "Content Understanding can process video segments and combine modalities into structured, time-aligned representations for downstream reasoning and search.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "29",
+        "answer": "1-C, 2-A, 3-B, 4-D",
+        "explanation": "Recognition transcribes, synthesis produces audio, speech translation changes language during recognition, and SSML controls synthesized speech characteristics.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/"
+    },
+    {
+        "id": "30",
+        "answer": "D",
+        "explanation": "SSML is designed to control pronunciation, pauses, speaking rate, pitch, volume, voice, and other speech-synthesis properties.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/"
+    },
+    {
+        "id": "31",
+        "answer": "D",
+        "explanation": "Speech translation processes audio streams and emits interim recognition and translation results with low latency. It can also support speech-to-speech output.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+    },
+    {
+        "id": "32",
+        "answer": "C",
+        "explanation": "Azure Translator is the direct prebuilt service for text translation. Speech translation is appropriate when the input is audio or a live spoken stream.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/"
+    },
+    {
+        "id": "33",
+        "answer": "A, C, D",
+        "explanation": "Generative prompting and Foundry Tools can extract entities and topics, summarize, and create structured outputs. Infrastructure capacity and physical image properties are not text-analysis results.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "34",
+        "answer": "B",
+        "explanation": "Grounding, domain instructions, examples, and a schema target the required format. An evaluation set tests whether summaries and citations meet compliance needs.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "35",
+        "answer": "D, A, B, F, E, C",
+        "explanation": "Ingestion connects to content, extracts and chunks it, embeds chunks, and stores them. Query time vectorizes the query, retrieves relevant passages, and grounds generation with those passages.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "36",
+        "answer": "1-D, 2-C, 3-B, 4-A",
+        "explanation": "BM25 ranks text, HNSW supports vector nearest-neighbor search, RRF combines parallel result lists, and semantic ranking reports a separate reranker score.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking"
+    },
+    {
+        "id": "37",
+        "answer": "B, C, E",
+        "explanation": "OCR recovers text from scans, layout analysis preserves structural relationships, and field extraction maps evidence to the required invoice schema.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "38",
+        "answer": "A, D, C, B",
+        "explanation": "The data source identifies input, the indexer reads it, the skillset enriches the content, and mappings or projections write the results to searchable index structures.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "39",
+        "answer": "D",
+        "explanation": "Markdown preserves readable structure such as headings and simple tables, making it useful for downstream chunking and RAG. JSON fields are better when a fixed machine schema is the primary need.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "40",
+        "answer": "A, B, C",
+        "explanation": "Least-privilege tools, explicit approvals, and deterministic enforcement outside the model constrain impact. Model confidence is not an authorization control.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "41",
+        "answer": "A",
+        "explanation": "Standard quota is allocated per subscription, region, model, and deployment type. The requested baseline allocations cannot exceed that pool, so quota must be freed from existing deployments or increased first.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota"
+    },
+    {
+        "id": "42",
+        "answer": "1-D, 2-A, 3-B, 4-C",
+        "explanation": "Global deployments maximize routing flexibility, Data Zone deployments constrain processing to the US or EU zone, and regional deployments constrain it to one region. Provisioned throughput reserves dedicated capacity.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput"
+    },
+    {
+        "id": "43",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Dynamic quota provides opportunistic throughput above the configured baseline but does not promise an additional ceiling. Successfully processed extra requests are billed, so the application still needs cost and rate controls.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/dynamic-quota"
+    },
+    {
+        "id": "44",
+        "answer": "1-D, 2-B, 3-A, 4-C",
+        "explanation": "Prompt Shields distinguishes attacks in user prompts from attacks in supplied documents. Analyze Image classifies visual harms, while task adherence evaluates whether proposed agent tool use aligns with the interaction.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "45",
+        "answer": "C",
+        "explanation": "Cognitive Services Usages Reader is the minimum role recommended for viewing quota usage across a subscription. Broader management roles grant unnecessary permissions, and the Search role is unrelated.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota"
+    },
+    {
+        "id": "46",
+        "answer": "B, C, E, F",
+        "explanation": "Versioned artifacts, automated evaluations, staged exposure, and rollback create a controlled release process. Unrecorded notebook changes and disabled telemetry remove reproducibility and early warning signals.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/cloud-evaluation"
+    },
+    {
+        "id": "47",
+        "answer": "A",
+        "explanation": "Safety policy tuning is an empirical tradeoff. Representative evaluation and production monitoring reveal false positives and missed harms; no single threshold provides an absolute safety guarantee.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "48",
+        "answer": "B, C, D, E",
+        "explanation": "Pipeline operations require ingestion failures, freshness, vectorization health, and measured retrieval quality. Portal appearance and deployment count do not show whether indexed evidence is current or relevant.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/search-monitor-usage"
+    },
+    {
+        "id": "49",
+        "answer": "A, C, E",
+        "explanation": "MCP extends an agent with remote tools, so the connection, authentication, approvals, and execution boundary must be governed. Tool discovery does not replace authorization, validation, or secret management.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/model-context-protocol"
+    },
+    {
+        "id": "50",
+        "answer": "B",
+        "explanation": "Foundry OpenAPI tools require each callable function to have an operationId, which gives the operation a usable tool identity. The API can use supported authentication methods and does not embed the agent prompt.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "51",
+        "answer": "B, C, A, E, D",
+        "explanation": "The application inspects and validates the proposed call before executing it. It then returns the actual tool result to the model, which can incorporate that evidence into a final response.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "52",
+        "answer": "A",
+        "explanation": "An idempotency key identifies one intended side effect across retries. The backend can record the completed operation and safely return the same label instead of creating another one after an ambiguous timeout.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "53",
+        "answer": "A, B, D",
+        "explanation": "Stable source metadata must survive indexing, retrieval, and generation. Validating cited identifiers against the actual retrieved set prevents fabricated links and makes the answer traceable to a specific evidence version.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "54",
+        "answer": "1-A, 2-C, 3-D, 4-B",
+        "explanation": "Retrieval quality evaluates the evidence set, groundedness checks support for response claims, relevance measures alignment to the user request, and safety evaluators detect configured content risks.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators"
+    },
+    {
+        "id": "55",
+        "answer": "D",
+        "explanation": "A measured routing strategy exploits lower-cost models where they meet the quality target and reserves a more capable model for hard cases. Evaluation and fallback criteria keep optimization from silently degrading results.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "56",
+        "answer": "A",
+        "explanation": "Schema-constrained structured output gives the model an explicit contract, while application validation and failure handling protect the downstream API. Prompt wording alone does not guarantee valid structure.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "57",
+        "answer": "1-A, 2-A, 3-B, 4-A",
+        "explanation": "The orchestration pattern should match task topology: fixed stages suit sequential workflows, and dynamic ownership suits handoff. Extra agents add complexity without benefit when a deterministic function suffices, while safeguards must span the system.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "58",
+        "answer": "A, B, E, F",
+        "explanation": "Correlated component traces, token accounting, timing and errors, and version metadata let engineers compare releases and isolate regressions. Final answer length alone cannot attribute cost or latency.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
+    },
+    {
+        "id": "59",
+        "answer": "C",
+        "explanation": "Microsoft documents DALL-E 3 as retired on March 4, 2026. New Azure image-generation solutions should use a supported GPT-image series model selected for the required quality, editing, latency, and cost characteristics.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "60",
+        "answer": "D",
+        "explanation": "Transparency requires an image format that supports an alpha channel, such as PNG, together with the supported transparent-background option. JPEG output cannot preserve transparency.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "61",
+        "answer": "B, D, E",
+        "explanation": "Current GPT-image models accept multimodal input, support editing and inpainting controls such as masks, and return base64 image data. Safety filtering still applies, and an image generator is not a search index.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "62",
+        "answer": "1-A, 2-A, 3-B, 4-A",
+        "explanation": "Visual safety combines harm classification, prompt-injection defenses, grounded accessibility output, and policy enforcement. A watermark can support provenance or policy but does not itself make content safe.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "63",
+        "answer": "1-B, 2-D, 3-C, 4-A",
+        "explanation": "Real-time transcription handles streams, fast transcription synchronously handles a single stored file, batch transcription processes large stored collections asynchronously, and Custom Speech adapts recognition to domain data.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text"
+    },
+    {
+        "id": "64",
+        "answer": "B",
+        "explanation": "A phrase list can bias speech recognition toward a small set of expected words or names at runtime. It is faster to apply than training a custom model, though broader persistent accuracy needs may justify Custom Speech.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list"
+    },
+    {
+        "id": "65",
+        "answer": "A, B, C",
+        "explanation": "SSML describes how synthesized speech should sound, including pronunciation, pauses, emphasis, voice, rate, pitch, and prosody. It does not configure search infrastructure or model quota.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/"
+    },
+    {
+        "id": "66",
+        "answer": "D",
+        "explanation": "Document Translation is designed to translate complete stored documents and preserve their structure and formatting. Speech translation applies to spoken input, not Word or PDF document processing.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/document-translation/overview"
+    },
+    {
+        "id": "67",
+        "answer": "A",
+        "explanation": "Index projections support one-to-many indexing patterns such as document chunking. They map each child chunk plus repeated parent metadata into the search index and can omit separate parent documents when appropriate.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/search-how-to-define-index-projections"
+    },
+    {
+        "id": "68",
+        "answer": "B, C, E",
+        "explanation": "The field schema defines the machine contract, detailed source and confidence information supports verification, and structured or Markdown content supports downstream workflows. Discarding provenance undermines grounded review.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "69",
+        "answer": "C",
+        "explanation": "Pre-filtering applies the filter while the vector query is executed, so ineligible tenant documents are excluded from the candidate search. Prompt instructions and semantic captions are not data-isolation controls.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-filters"
+    },
+    {
+        "id": "70",
+        "answer": "B, A, C, D",
+        "explanation": "The indexer first reads source content, the Document Layout skill extracts structure and chunks it, embeddings are generated for those chunks, and index projections map the enriched child documents into the search index.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/search-how-to-semantic-chunking"
+    },
+    {
+        "id": "71",
+        "answer": "1-C, 2-B",
+        "explanation": "Microsoft documents AIServices as the required resource kind for a Foundry resource and S0 as the standard SKU in the Azure CLI creation example. The command creates the billable resource in the chosen resource group and region.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource"
+    },
+    {
+        "id": "72",
+        "answer": "B",
+        "explanation": "A Microsoft Foundry resource is the unified Azure resource boundary for projects and supported AI capabilities. Storage and Search can be connected resources, but neither replaces the Foundry resource or its project and governance boundary.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource"
+    },
+    {
+        "id": "73",
+        "answer": "1-B, 2-B",
+        "explanation": "Foundry User is the least-privilege built-in role for developers who build and test within a project. Assigning its stable role definition ID at the project scope avoids granting access to unrelated projects or broader Azure resources.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "74",
+        "answer": "B",
+        "explanation": "Foundry Agent Consumer grants endpoint interaction without development permissions. Assigning it at the individual agent scope further limits the principal to that agent; Reader and Contributor do not provide the required data-plane interaction permission.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "75",
+        "answer": "A",
+        "explanation": "A valid token proves authentication, while HTTP 403 commonly indicates that authorization is missing. The principal needs the appropriate Foundry data-plane role at a scope that contains the requested project or resource operation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry"
+    },
+    {
+        "id": "76",
+        "answer": "B",
+        "explanation": "Foundry supports account/resource and project connections. A centrally managed reusable connection can be shared where intended, while project and target-service RBAC remain narrowly scoped. Keys in repositories and broad Owner access defeat least privilege.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add"
+    },
+    {
+        "id": "77",
+        "answer": "C",
+        "explanation": "A user delegation SAS is secured with Microsoft Entra credentials instead of the Storage account key and can be constrained to the required resource, permission, and short expiry. It is the recommended SAS type when supported.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview"
+    },
+    {
+        "id": "78",
+        "answer": "A, C",
+        "explanation": "Private endpoints provide private network interfaces, and private DNS resolves service names to those interfaces. Disabling public network access closes the public path; client-side keys and model settings do not provide network isolation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/configure-private-link"
+    },
+    {
+        "id": "79",
+        "answer": "1-B, 2-C",
+        "explanation": "The Azure AI Projects client uses the Foundry project endpoint and a TokenCredential. DefaultAzureCredential supports local Azure CLI credentials and managed identity in Azure without placing an API key in source code.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/responses-api"
+    },
+    {
+        "id": "80",
+        "answer": "1-A, 2-C",
+        "explanation": "AIProjectClient.get_openai_client returns an authenticated client for Responses operations. The model argument is the Foundry deployment name, not the project endpoint or tenant identifier.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/responses-api"
+    },
+    {
+        "id": "81",
+        "answer": "1-B, 2-C",
+        "explanation": "JSON Schema represents a named-argument tool payload as an object and declares its fields under properties. Required and enum constraints further reduce ambiguous or invalid tool arguments before server-side validation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "82",
+        "answer": "1-B, 2-A",
+        "explanation": "The Prompt Shields REST path uses API version 2024-09-01. The body contains userPrompt and a documents array so the response can independently report direct user-prompt attacks and indirect attacks in grounding documents.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak"
+    },
+    {
+        "id": "83",
+        "answer": "C",
+        "explanation": "A 403 response after successful token acquisition points to authorization rather than model behavior. The identity needs an RBAC data action that permits interaction with the target agent endpoint at an applicable project or agent scope.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "84",
+        "answer": "B",
+        "explanation": "A detected document attack identifies untrusted grounding content that may be trying to redirect the model. The application should enforce its block or exclusion policy and retain an audit event; Prompt Shields does not replace other safety controls.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak"
+    },
+    {
+        "id": "85",
+        "answer": "D",
+        "explanation": "HTTP 429 indicates throttling. A bounded retry policy that respects server guidance and adds exponential backoff with jitter reduces synchronized retry pressure while still recovering from a transient capacity condition.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/developer/python/sdk/fundamentals/errors"
+    },
+    {
+        "id": "86",
+        "answer": "1-A, 2-C, 3-B",
+        "explanation": "DeploymentNotFound usually means the deployment name is absent or misspelled, 401 indicates missing or invalid authentication, and 429 indicates rate limiting that should be handled with a controlled backoff policy.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "87",
+        "answer": "1-C, 2-B",
+        "explanation": "GPT-image editing uses the images/edits operation with multipart image data. Supplying the source image, prompt, and mask lets the model perform an inpainting-style edit constrained to the mask-defined region.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "88",
+        "answer": "B",
+        "explanation": "The image-editing guidance requires the mask to have the same dimensions as the input image. This keeps the editable pixels spatially aligned with the source; a vector or unrelated text description is not an image mask.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "89",
+        "answer": "A",
+        "explanation": "Content Understanding supports video analysis that combines speech and visual evidence into structured results. Time-aligned segments and grounding let reviewers verify a claim against the relevant scene instead of trusting an untraceable summary.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "90",
+        "answer": "1-A, 2-B, 3-B",
+        "explanation": "Current GPT-image models support editing and variations, and Azure documents base64 image output rather than requiring hosted URLs. For a masked edit, the mask must align with and have the same dimensions as the input image.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "91",
+        "answer": "1-A, 2-B",
+        "explanation": "The short-audio Speech REST endpoint requires the recognition locale in the language query parameter and an audio Content-Type that matches the binary body. A 16-kHz PCM WAV uses the documented audio/wav codec and sample-rate value.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short"
+    },
+    {
+        "id": "92",
+        "answer": "C",
+        "explanation": "Speech credentials and regional endpoints must refer to the same resource context. A 401 is an authentication problem, so the team should verify the matching key, resource endpoint, region, and authorization header before changing audio settings.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short"
+    },
+    {
+        "id": "93",
+        "answer": "C",
+        "explanation": "Batch transcription is an asynchronous service for large volumes of prerecorded audio in storage. Real-time recognition is intended for live or interactive streams and would add unnecessary orchestration for a nightly historical workload.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription"
+    },
+    {
+        "id": "94",
+        "answer": "C",
+        "explanation": "Document Intelligence provides a prebuilt invoice model for standard invoice fields and line items. Starting with that specialized model is more direct than applying a video, speech, or image-generation capability to structured business documents.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+    },
+    {
+        "id": "95",
+        "answer": "B",
+        "explanation": "Content Understanding custom analyzers support documents, images, audio, and video and can infer schema-described fields from unstructured content without labeled training examples. A single structured-document prebuilt cannot cover the multimodal package.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+    },
+    {
+        "id": "96",
+        "answer": "1-C, 2-B",
+        "explanation": "Document Intelligence v4.0 GA uses API version 2024-11-30. The prebuilt-layout model extracts text, tables, selection marks, and document structure through the documentModels/{modelId}:analyze operation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/get-started-sdks-rest-api?view=doc-intel-4.0.0"
+    },
+    {
+        "id": "97",
+        "answer": "1-A, 2-C",
+        "explanation": "The asynchronous analyze response exposes its result URL in Operation-Location. The client polls that URL until a terminal status is returned; Succeeded indicates that the analyzed content and fields are ready to consume.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/quickstart/use-rest-api"
+    },
+    {
+        "id": "98",
+        "answer": "1-A, 2-C",
+        "explanation": "A vector field uses Collection(Edm.Single), must be searchable, declares dimensions matching the embedding model, and references a vectorSearchProfile defined in the index. A semantic configuration or text analyzer is not a vector profile.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-create-index"
+    },
+    {
+        "id": "99",
+        "answer": "1-A, 2-A",
+        "explanation": "A custom analyzer uses the Microsoft.Azure.Search.CustomAnalyzer OData type and exactly one tokenizer. keyword_v2 emits the whole input as a token, making it suitable when punctuation-heavy identifiers must remain intact before normalization.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/index-add-custom-analyzers"
+    },
+    {
+        "id": "100",
+        "answer": "B",
+        "explanation": "Azure AI Search does not let an existing field be changed to filterable in place. The supported choices are a new field populated with the desired attribute or an index rebuild; prompt instructions are not an authorization filter.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/search-filters"
+    },
+    {
+        "id": "101",
+        "answer": "B",
+        "explanation": "A Document Intelligence custom neural model is designed for custom extraction from labeled structured or semi-structured documents with layout variation. The training build mode is neural; unrelated media and ranking services do not train field extraction.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/train/custom-neural?view=doc-intel-4.0.0"
+    },
+    {
+        "id": "102",
+        "answer": "B, C, D",
+        "explanation": "A typed field schema supplies the machine contract, modality-appropriate extraction preserves useful content, and confidence plus grounding supports reviewer verification. Discarding evidence or auto-approving uncertain fields undermines reliable automation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "103",
+        "answer": "1-C, 2-C, 3-C",
+        "explanation": "The bearer-token provider requests the Foundry data-plane audience. The OpenAI client points to the project /openai/v1/ path and receives that provider through api_key.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "104",
+        "answer": "1-B, 2-B",
+        "explanation": "Cognitive Services Usages Reader at subscription scope is the narrow documented assignment for viewing Azure OpenAI quota without resource or deployment administration.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota"
+    },
+    {
+        "id": "105",
+        "answer": "1-B, 2-A, 3-B",
+        "explanation": "Azure SDK HTTP failures use HttpResponseError. A 429 handler should honor Retry-After, bound its delay and attempts, and retry only operations that are safe to repeat.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/developer/python/sdk/fundamentals/errors"
+    },
+    {
+        "id": "106",
+        "answer": "1-A, 2-A",
+        "explanation": "haltOnBlocklistHit controls whether analysis stops after a blocklist hit. FourSeverityLevels requests the 0, 2, 4, and 6 severity scale.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "107",
+        "answer": "1-B, 2-C, 3-A",
+        "explanation": "Tenant IDs should be exact filterable strings. They don't need full-text tokenization, and the query must use preFilter so unauthorized documents never enter vector candidate scoring.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/search-filters"
+    },
+    {
+        "id": "108",
+        "answer": "1-A, 2-A, 3-C",
+        "explanation": "The current SDK uses PromptAgentDefinition and project.agents.create_version. Agents are identified by name and version rather than an older AgentID pattern.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "109",
+        "answer": "1-A, 2-A",
+        "explanation": "A conversation is a durable container for multi-turn items. Responses join it through the conversation parameter; previous_response_id is an alternative chaining mechanism, not the requested container.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "110",
+        "answer": "1-C, 2-B, 3-C",
+        "explanation": "A persisted agent can be invoked through responses.create with an agent_reference. stream=True returns events, and each available delta is written incrementally.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "111",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Responses API structured output is configured in text.format. json_schema with strict true constrains the generated object to the supported schema rather than merely requesting valid JSON.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "112",
+        "answer": "1-A, 2-C, 3-B",
+        "explanation": "A strict function tool uses an object schema, constrains enumerated values with enum, lists required fields, and sets additionalProperties to false. The server must still validate authorization and arguments.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs"
+    },
+    {
+        "id": "113",
+        "answer": "1-B, 2-A, 3-A",
+        "explanation": "Text-to-image uses client.images.generate. Azure GPT-image responses return base64 content in b64_json, which the application decodes before writing the output file.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "114",
+        "answer": "1-B, 2-C, 3-A",
+        "explanation": "SpeechRecognizer handles speech-to-text. The recognizing event exposes interim hypotheses, and start_continuous_recognition keeps the session active until stopped.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/"
+    },
+    {
+        "id": "115",
+        "answer": "1-B, 2-A, 3-C",
+        "explanation": "Translator Text uses the /translate operation with api-version 3.0. Regional and multi-service resources send Ocp-Apim-Subscription-Region along with the key.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/"
+    },
+    {
+        "id": "116",
+        "answer": "C",
+        "explanation": "Continuous evaluation samples deployed interactions and applies configured evaluators so quality and safety can be monitored over time. Traces provide diagnostic evidence, but a trace alone is not an evaluation score.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "117",
+        "answer": "D",
+        "explanation": "Continuous evaluation uses the project managed identity to perform its work. Grant that workload identity the documented Foundry project role at the narrowest required scope instead of widening human or tenant permissions.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/how-to-monitor-agents-dashboard?view=foundry"
+    },
+    {
+        "id": "118",
+        "answer": "A",
+        "explanation": "Preview status is a lifecycle and support constraint. It should be captured with the design, validated against requirements, and accepted explicitly rather than being inferred from portal availability or hidden by copied schemas.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "119",
+        "answer": "B",
+        "explanation": "A consumption-style deployment plus measurement fits an uncertain bursty workload. Provisioned capacity becomes easier to justify after sustained demand and latency requirements are known and geographic constraints are satisfied.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput"
+    },
+    {
+        "id": "120",
+        "answer": "B",
+        "explanation": "Private endpoint traffic depends on name resolution mapping the service hostname to the endpoint's private address. Routing alone does not rewrite DNS, and credentials or model quota cannot correct the resolved destination.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry"
+    },
+    {
+        "id": "121",
+        "answer": "C",
+        "explanation": "Evaluation measures response qualities such as groundedness, while correlated traces expose the retrieval, model, and tool operations that produced an interaction. The two signals answer different but complementary questions.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "122",
+        "answer": "A, B",
+        "explanation": "Reproducible provenance connects the output to its exact model/deployment, inputs, parameters, source assets, safety results, and approval. Current catalog metadata or superficial file properties cannot reconstruct an earlier generation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
+    },
+    {
+        "id": "123",
+        "answer": "B, D",
+        "explanation": "A narrow schema and least-privilege credential bound what the tool can do, while approval gates the consequential action. Broad roles and secrets in prompts increase both accidental and adversarial impact.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "124",
+        "answer": "1-A, 2-B",
+        "explanation": "DefaultAzureCredential follows a credential chain that supports local developer authentication and managed identity in Azure. AzureKeyCredential would require storing and rotating a service key.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry"
+    },
+    {
+        "id": "125",
+        "answer": "1-A, 2-A",
+        "explanation": "A managed identity is represented by a service principal. Foundry User supplies project data-plane capabilities without the broad resource-management authority of Owner, and the project scope limits the assignment.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "126",
+        "answer": "1-C",
+        "explanation": "Setting additionalProperties to false rejects undeclared arguments. Combined with explicit required fields and constraints, this reduces the tool's accepted input surface and makes validation deterministic.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "127",
+        "answer": "B, A, C, D",
+        "explanation": "A representative dataset precedes evaluation, evaluation evidence informs the release gate, and production monitoring begins only after the approved candidate is deployed. Reversing the order turns production users into the test set.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "128",
+        "answer": "1-C, 2-A, 3-D",
+        "explanation": "Evaluation scores describe response quality, traces locate latency within an interaction, and approval records establish accountability for consequential actions. Quota data cannot substitute for any of those records.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "129",
+        "answer": "B",
+        "explanation": "The documented {{$userId}} scope resolves an end-user identity from the x-memory-user-id header or the caller's Entra identity. A static agent or project scope would intentionally share memory across users.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage?view=foundry"
+    },
+    {
+        "id": "130",
+        "answer": "D",
+        "explanation": "Conversation state preserves context within the active interaction without turning transient identifiers into durable cross-session memory. File search and a shared system message would create inappropriate persistence or disclosure.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage?view=foundry"
+    },
+    {
+        "id": "131",
+        "answer": "A",
+        "explanation": "File search uploads and indexes supported documents in a vector store that can be attached to the agent. Memory stores user-level learned information; they are not a substitute for document ingestion and retrieval.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search"
+    },
+    {
+        "id": "132",
+        "answer": "B",
+        "explanation": "For the documented file-search scenario, tool_choice='required' forces tool use for that response. It does not guarantee relevant evidence exists, so vector-store attachment and indexing must still be verified.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search"
+    },
+    {
+        "id": "133",
+        "answer": "D",
+        "explanation": "The agent uses operation metadata to select and call tools. Unique operation IDs plus precise descriptions and bounded schemas reduce ambiguity; removing authentication or constraints makes the integration less safe.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "134",
+        "answer": "C",
+        "explanation": "A sequential workflow explicitly preserves the required processing order and passes outputs between nodes. Dynamic group chat or uncoordinated parallel work would not guarantee extraction before validation and summary.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "135",
+        "answer": "B",
+        "explanation": "Foundry workflow Power Fx expressions prefix local variables with Local., and Upper transforms a string to uppercase. System. is reserved for documented system variables rather than saved local values.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "136",
+        "answer": "B",
+        "explanation": "Approval must gate the consequential operation and cover the exact action and arguments that will execute. Post-action notification, hidden model reasoning, or blanket version approval cannot prevent an unwanted transaction.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "137",
+        "answer": "C",
+        "explanation": "Explicit roles, routing criteria, and structured transfer context make delegation observable and evaluable. Identical roles and hidden routing decisions create ambiguous ownership and make failures difficult to reproduce.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "138",
+        "answer": "C",
+        "explanation": "Agent evaluation should inspect the process as well as the final answer. Tool-input accuracy checks whether required parameters, types, formats, and values are appropriate, while task adherence checks behavioral alignment.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "139",
+        "answer": "A, B",
+        "explanation": "Memory should be isolated by user, minimized, protected, and governed with retention and deletion controls. A shared scope or indefinite retention creates avoidable privacy and cross-user disclosure risks.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage?view=foundry"
+    },
+    {
+        "id": "140",
+        "answer": "B, C",
+        "explanation": "Unique, descriptive operations and bounded authenticated schemas reduce ambiguity and constrain accepted actions. Undeclared arguments and secrets in descriptions expand the attack surface and weaken validation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "141",
+        "answer": "1-A, 2-A",
+        "explanation": "The {{$userId}} placeholder enables per-user isolation when the request supplies the appropriate identity. The documented default-style production delay is five minutes; tiny test delays cause excessive memory updates.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage?view=foundry"
+    },
+    {
+        "id": "142",
+        "answer": "1-A, 2-B",
+        "explanation": "The agent must declare the file_search tool and attach a vector-store ID through its file-search resources. A file ID or conversation ID does not identify the indexed retrieval collection.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search"
+    },
+    {
+        "id": "143",
+        "answer": "1-B",
+        "explanation": "The required setting prevents the response from completing without a configured tool call. Auto permits the model to answer without retrieval, while none explicitly disables tool use.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search"
+    },
+    {
+        "id": "144",
+        "answer": "1-A, 2-B, 3-C",
+        "explanation": "Conversation state is session-scoped, a per-user memory store supports durable learned preferences, and file search provides retrieval over uploaded documents. Treating these as interchangeable creates retention or grounding errors.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage?view=foundry"
+    },
+    {
+        "id": "145",
+        "answer": "D",
+        "explanation": "A visually grounded answer must distinguish observed evidence from missing information. Requesting another image is appropriate when the required region is absent; inference or generated imagery cannot establish the real connector's state.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "146",
+        "answer": "D",
+        "explanation": "A mask constrains an inpainting-style edit to the intended region while the source image provides the pixels that should be preserved. Prompt-only regeneration offers no equivalent boundary or source fidelity.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "147",
+        "answer": "B",
+        "explanation": "The b64_json field carries base64-encoded image bytes. The application must decode it before writing an image file; treating it as a URL or writing the text itself produces an invalid artifact.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "148",
+        "answer": "C, D",
+        "explanation": "Accessible descriptions should communicate relevant visible information and represent uncertainty honestly. Unsupported claims and mechanically long output can mislead users and obscure the image's actual purpose.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "149",
+        "answer": "A, B",
+        "explanation": "Content classification and indirect prompt-attack detection address different threat categories and should be layered. Better resolution does not establish trust, and untrusted text must never override system policy.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak"
+    },
+    {
+        "id": "150",
+        "answer": "1-B, 2-A",
+        "explanation": "Current image-generation responses can return the image in b64_json. base64.b64decode converts that text representation into the binary bytes expected by an image file.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "151",
+        "answer": "1-A, 2-B, 3-C",
+        "explanation": "Multimodal reasoning handles contextual visual questions, a mask constrains a localized edit, and content-safety classification evaluates configured harm categories. Each mechanism solves a different visual task.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "152",
+        "answer": "C",
+        "explanation": "Translator does not reliably support sentences containing mixed-language text. Segmenting the content into single-language units and specifying the intended source language avoids asking one request to interpret conflicting language context.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues"
+    },
+    {
+        "id": "153",
+        "answer": "D",
+        "explanation": "The documented behaviors differ: a custom endpoint falls back to the newest base model for its locale, potentially reducing domain accuracy, while batch transcription requests that reference an expired model fail with a client error.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-model-and-endpoint-lifecycle"
+    },
+    {
+        "id": "154",
+        "answer": "C",
+        "explanation": "Azure Language PII detection identifies supported personal-information categories and can return redacted text. Translation, synthesis, and semantic ranking do not provide entity-level PII recognition and redaction.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "155",
+        "answer": "A, D",
+        "explanation": "PII controls should occur before broad diagnostic propagation, and retained sensitive metadata should be minimized to the workflow's needs. Speech-derived text can contain the same personal information as typed text.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "156",
+        "answer": "1-C, 2-C",
+        "explanation": "recognize_pii_entities runs the PII operation, and redacted_text contains the service-generated text with recognized entities obscured. The entities collection instead contains detailed detections and offsets.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "157",
+        "answer": "1-C, 2-C",
+        "explanation": "The translate operation converts the isolated segment, and from=fr supplies its known source language. Segmentation prevents the request from containing multiple languages that the service does not reliably handle as one sentence.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues"
+    },
+    {
+        "id": "158",
+        "answer": "A, D, C, B",
+        "explanation": "The mitigation begins by isolating single-language inputs, then associating each with the proper source language. Translation occurs per segment before ordered reconstruction and any review required by the scenario.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues"
+    },
+    {
+        "id": "159",
+        "answer": "D",
+        "explanation": "The Text Split skill performs chunking and the Azure OpenAI Embedding skill converts each chunk into a vector during indexing. Semantic ranking is a query-time ranking capability rather than an embedding skill.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization"
+    },
+    {
+        "id": "160",
+        "answer": "B",
+        "explanation": "A non-none imageAction such as generateNormalizedImages produces the normalized image collection used by downstream enrichment. Query ranking and key-field choices do not extract embedded images.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-document-extraction"
+    },
+    {
+        "id": "161",
+        "answer": "C",
+        "explanation": "Content Understanding analyzers are designed for schema-based extraction across documents, images, audio, and video. Document Intelligence remains strong for supported document-centric and stable-layout workloads but is not a universal multimedia parser.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "162",
+        "answer": "A, B",
+        "explanation": "The indexer-driven skillset creates chunk vectors, and the index vectorizer converts text queries with the same embedding model. Mismatched vector spaces cannot be compared meaningfully, and semantic configuration does not store vectors.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization"
+    },
+    {
+        "id": "163",
+        "answer": "1-B, 2-A",
+        "explanation": "SplitSkill chunks the document text, and AzureOpenAIEmbeddingSkill generates vectors over those chunks. OCR, merge, language-detection, and sentiment skills do not create this chunk-and-vector sequence.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization"
+    },
+    {
+        "id": "164",
+        "answer": "D, C, A, B",
+        "explanation": "The indexer drives data retrieval, enrichment first creates chunks and then their vectors, and mappings or projections persist the enriched outputs. Query-time vectorization occurs later when users search.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization"
+    },
+    {
+        "id": "165",
+        "answer": "1-A, 2-D, 3-C",
+        "explanation": "Normalized images feed visual enrichment, structured JSON supports deterministic business integration, and layout-aware Markdown preserves useful document organization for reasoning. Quota metrics are operational rather than extracted content.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "166",
+        "answer": "A",
+        "explanation": "Projects separate the work, while the resource supplies shared deployments, connections and governance.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "167",
+        "answer": "C",
+        "explanation": "Reachability is a network control. Projects and content filters do not change it.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "168",
+        "answer": "D",
+        "explanation": "Pay-per-token suits variable load. Provisioned throughput reserves capacity that would sit idle.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "169",
+        "answer": "B",
+        "explanation": "Provisioned deployments reserve capacity. Batch is asynchronous, and developer deployments are for evaluating fine-tuned models.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "170",
+        "answer": "B",
+        "explanation": "Quota is assigned to the subscription. A project alone does not isolate it.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "171",
+        "answer": "C",
+        "explanation": "A resource-level connection is available to its projects.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "172",
+        "answer": "D",
+        "explanation": "The private endpoint covers the network requirement, and managed identity removes stored secrets.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "173",
+        "answer": "A",
+        "explanation": "Scoping the connection to the project keeps other projects from using it. Prompts and content filters are not access controls.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "174",
+        "answer": "B",
+        "explanation": "With no stated constraints, choose the simplest setup.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "175",
+        "answer": "D",
+        "explanation": "Independence is needed between groups, so use a resource for each. Projects then separate the use cases inside a group.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "176",
+        "answer": "A",
+        "explanation": "The input is an image; no text-only model can process visual defect detection directly.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "177",
+        "answer": "D",
+        "explanation": "On-device/offline + narrow, well-defined classification task = SLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "178",
+        "answer": "B",
+        "explanation": "This is a pre-built Foundry Tool use case; don't hand-build web retrieval when the tool exists.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "179",
+        "answer": "A",
+        "explanation": "Long-context synthesis and open-ended multi-step reasoning favors an LLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "180",
+        "answer": "D",
+        "explanation": "Narrow, high-volume, cost-constrained classification = SLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "181",
+        "answer": "A",
+        "explanation": "Video input requires multimodal capability.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "182",
+        "answer": "B",
+        "explanation": "Actual code execution should use the managed Foundry code interpreter tool rather than relying on the model to simulate execution.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "183",
+        "answer": "C",
+        "explanation": "Offline + strict latency + narrow task is the textbook SLM trigger, even though \"intent classification\" sounds like it could use an LLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "184",
+        "answer": "C",
+        "explanation": "Absent any constraint, default to the model matching the reasoning complexity: LLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "185",
+        "answer": "B",
+        "explanation": "This is a modality mismatch: capability doesn't fix a model that can't accept the input type at all.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "186",
+        "answer": "A",
+        "explanation": "Fixed categories, high volume, low latency/cost priority = SLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "187",
+        "answer": "D",
+        "explanation": "Open-ended grounded Q&A over long text = LLM + retrieval.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "188",
+        "answer": "B",
+        "explanation": "Structured extraction from scanned/varied-layout documents is Document Intelligence's purpose-built job.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "189",
+        "answer": "A",
+        "explanation": "Mixed text/image input requires multimodal support.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "190",
+        "answer": "D",
+        "explanation": "Short input, fixed format, high volume, low complexity = SLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "191",
+        "answer": "B",
+        "explanation": "Semantic (meaning-based) matching is what embeddings + vector search are for.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "192",
+        "answer": "D",
+        "explanation": "Image input plus generated natural-language description = multimodal model.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "193",
+        "answer": "B",
+        "explanation": "Fixed categories, huge volume, no explanation needed = SLM/classification model, not a general LLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "194",
+        "answer": "A",
+        "explanation": "Audio-to-text conversion is Azure AI Speech's job, upstream of the LLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "195",
+        "answer": "B",
+        "explanation": "Pure translation with no reasoning requirement is a purpose-built Translator task, not an LLM task.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "196",
+        "answer": "C",
+        "explanation": "Multi-step planning, tool orchestration, and reasoning is core LLM agentic capability.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "197",
+        "answer": "D",
+        "explanation": "Reading and reasoning over an image requires multimodal capability.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "198",
+        "answer": "A",
+        "explanation": "Named entity recognition is a purpose-built Azure AI Language capability, not a generation task.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "199",
+        "answer": "A",
+        "explanation": "Pure character extraction from images is OCR, not a reasoning task.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "200",
+        "answer": "C",
+        "explanation": "Open-ended reasoning, variable phrasing, and quality-over-cost priority all point to LLM.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "201",
+        "answer": "C",
+        "explanation": "Exact-phrase matching at scale doesn't need reasoning at all; a lightweight/search-based approach is most cost-efficient.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "202",
+        "answer": "C",
+        "explanation": "This is the modality-mismatch trap: no prompt or context-window trick fixes a model that can't accept the input type.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "203",
+        "answer": "D",
+        "explanation": "Large-scale grounded retrieval-augmented generation needs the full search + retrieval + LLM stack.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "204",
+        "answer": "B",
+        "explanation": "Content moderation has a dedicated, purpose-built service: Azure AI Content Safety.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "205",
+        "answer": "C",
+        "explanation": "Fixed categories/actions, high volume, cost priority, consistent structured output = SLM/specialized extraction model, not a large multimodal model.",
+        "source": "tpriyadata/microsoft-ai-103-study-guide"
+    },
+    {
+        "id": "206",
+        "answer": "B",
+        "explanation": "The get_bearer_token_provider call wraps DefaultAzureCredential and supplies Microsoft Entra tokens for keyless authentication.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "207",
+        "answer": "D",
+        "explanation": "The request explicitly sets reasoning_effort to medium.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "208",
+        "answer": "A",
+        "explanation": "Keys should not be hardcoded in production code. Prefer managed identity/RBAC where supported or secure secret storage.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "209",
+        "answer": "A",
+        "explanation": "The top parameter limits the returned results to five documents.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "210",
+        "answer": "B",
+        "explanation": "The model argument is read from os.environ['MODEL_DEPLOYMENT_NAME'].",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "211",
+        "answer": "C",
+        "explanation": "Hybrid retrieval handles exact identifiers and semantic similarity together.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "212",
+        "answer": "B",
+        "explanation": "Memory and retrieval serve different purposes.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "213",
+        "answer": "B",
+        "explanation": "Hybrid search combines keyword/full-text input with vector retrieval in the same request.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "214",
+        "answer": "D",
+        "explanation": "The VectorizedQuery fields argument is set to DescriptionVector.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "215",
+        "answer": "A",
+        "explanation": "Semantic ranking is requested by setting query_type to semantic with a semantic configuration.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "216",
+        "answer": "C",
+        "explanation": "The vector_filter_mode value is postFilter, so the filter is applied after vector retrieval.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "217",
+        "answer": "A",
+        "explanation": "The agent definition includes CodeInterpreterTool(), enabling code interpreter capabilities.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "218",
+        "answer": "B",
+        "explanation": "Foundry agent tools commonly pass both tool definitions and their resources into agent creation.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "219",
+        "answer": "B",
+        "explanation": "The structured_inputs dictionary defines vector_store_id with required=True.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "220",
+        "answer": "B",
+        "explanation": "The k_nearest_neighbors setting requests 10 nearest neighbors for the vector query.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "221",
+        "answer": "D",
+        "explanation": "The request sets max_tokens to 300.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "222",
+        "answer": "C",
+        "explanation": "The text content item contains the user question; the image_url item supplies the visual evidence.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "223",
+        "answer": "C",
+        "explanation": "The speech_synthesis_voice_name property is set to en-US-Ava:DragonHDLatestNeural.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "224",
+        "answer": "D",
+        "explanation": "The Speech SDK sample checks SynthesizingAudioCompleted for successful synthesis.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "225",
+        "answer": "D",
+        "explanation": "The to_languages list includes 'de', and each value is passed to add_target_language.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "226",
+        "answer": "C",
+        "explanation": "TextAnalyticsClient.analyze_sentiment performs sentiment analysis on the document list.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "227",
+        "answer": "B",
+        "explanation": "The show_opinion_mining argument asks for mined opinions in addition to sentiment.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "228",
+        "answer": "C",
+        "explanation": "SpeechSynthesizer.speak_text_async synthesizes audio from text.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "229",
+        "answer": "D",
+        "explanation": "Microsoft Learn describes Voice Live API integration through WebSocket events for real-time voice agents.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "230",
+        "answer": "C",
+        "explanation": "Voice Live is fully managed and does not require you to deploy an audio model separately.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "231",
+        "answer": "C",
+        "explanation": "The SpeechRecognizer sample uses recognize_once_async().get() to capture and transcribe one utterance.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "232",
+        "answer": "D",
+        "explanation": "The Speech SDK result properties can return the service JSON result by using SpeechServiceResponse_JsonResult.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "233",
+        "answer": "A",
+        "explanation": "The PronunciationAssessmentConfig JSON sets granularity to Phoneme.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "234",
+        "answer": "B",
+        "explanation": "The SpeechTranslationConfig adds 'it' as the target language.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "235",
+        "answer": "D",
+        "explanation": "The Speech SDK continuous translation sample starts recognition and later stops it with stop_continuous_recognition().",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "236",
+        "answer": "C",
+        "explanation": "LanguageIdMode controls whether source language identification runs at start or continuously.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "237",
+        "answer": "A",
+        "explanation": "The first argument to begin_analyze_document is prebuilt-invoice.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "238",
+        "answer": "C",
+        "explanation": "AnalyzeDocumentRequest receives the invoice URL through url_source.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "239",
+        "answer": "C",
+        "explanation": "The query_fields list contains Address and InvoiceNumber.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "240",
+        "answer": "C",
+        "explanation": "The begin_analyze call sets analyzer_id to prebuilt-invoice.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "241",
+        "answer": "D",
+        "explanation": "The documentSearch example prints content.markdown for downstream document representation.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "242",
+        "answer": "C, D",
+        "explanation": "Managed identity provides an identity, but access still depends on RBAC.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "243",
+        "answer": "1-D, 2-C",
+        "explanation": "The first blank is about identity creation and the second is about authorization.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "244",
+        "answer": "1-A, 2-D",
+        "explanation": "RAG retrieves relevant content and passes it to the model.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "245",
+        "answer": "1-B, 2-A",
+        "explanation": "The request config uses response_format with type json_object.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "246",
+        "answer": "1-C, 2-A",
+        "explanation": "Multimodal prompts combine text with image input.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "247",
+        "answer": "1-A, 2-A",
+        "explanation": "The recognizer object performs one-shot speech recognition with recognize_once_async.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "248",
+        "answer": "1-B, 2-B",
+        "explanation": "The index stores content and the indexer imports it.",
+        "source": "pvejayan/ai103-exam-simulator"
+    },
+    {
+        "id": "249",
+        "answer": "A",
+        "explanation": "DefaultAzureCredential can use the App Service managed identity, while the resource-scoped Foundry User role grants the required Foundry data-plane access without storing an API key.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry"
+    },
+    {
+        "id": "250",
+        "answer": "A",
+        "explanation": "Prompt Shields analyzes user prompts and documents. Its document-attack detection is designed to identify indirect prompt injection embedded in third-party grounding content.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak"
+    },
+    {
+        "id": "251",
+        "answer": "B",
+        "explanation": "Content Understanding analyzers are the better fit for varied, unstructured, multimodal documents, inferred fields, zero-shot schemas, and rich downstream representations. Document Intelligence prebuilts are strongest for supported structured document types.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+    },
+    {
+        "id": "252",
+        "answer": "A",
+        "explanation": "Translator documents mixed-language sentences as a known limitation. Segmenting the input and specifying the intended source language are documented mitigations for incorrect or incomplete translation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues"
+    },
+    {
+        "id": "253",
+        "answer": "B",
+        "explanation": "The design propagates sensitive content before applying the stated protection. PII detection and minimization should occur before ordinary diagnostic logging whenever redacted content and safe identifiers are sufficient.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "254",
+        "answer": "A",
+        "explanation": "The approval is placed before the consequential call and covers the exact action that will execute. This provides a meaningful human-in-the-loop control instead of a notification after the change.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "255",
+        "answer": "A",
+        "explanation": "Applying the authorization filter before scoring keeps documents from other tenants out of the candidate set and therefore out of the grounding context. Post-answer filtering would be too late.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/search-security-trimming-for-azure-search"
+    },
+    {
+        "id": "256",
+        "answer": "B",
+        "explanation": "Retrieval relevance does not establish instruction trust. Partner documents remain untrusted data and should be screened for document attacks; their text must not override higher-priority system behavior.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak"
+    },
+    {
+        "id": "257",
+        "answer": "A",
+        "explanation": "Continuous evaluation detects changes in response quality, while correlated retrieval traces expose the evidence and operations behind affected interactions. Together they support both monitoring and diagnosis.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "258",
+        "answer": "A",
+        "explanation": "The source preserves the approved subject and the mask bounds the region that generation may change. This directly supports background replacement without unconstrained regeneration of the product.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "259",
+        "answer": "B",
+        "explanation": "The design collapses the required security boundary and substitutes model self-assessment for human approval. Publishing authority should remain with the controlled component that validates an explicit approval event.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "260",
+        "answer": "A",
+        "explanation": "The explicit approvals gate the consequential action, the version binds approval to exact content, and the idempotency identifier protects the publishing call from duplicate execution during retries.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "261",
+        "answer": "A, C",
+        "explanation": "DefaultAzureCredential can use the App Service managed identity in Azure. Pair it with least-privilege data-plane roles; neither long-lived keys nor subscription-wide Owner access is required.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "262",
+        "answer": "B",
+        "explanation": "Hybrid retrieval covers exact terms and semantic similarity. Semantic reranking improves relevance, while returned URLs and excerpts give the model evidence it can cite.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-overview"
+    },
+    {
+        "id": "263",
+        "answer": "A",
+        "explanation": "A human-in-the-loop step creates a real approval boundary before a consequential write operation. Notification after execution is only auditing, not authorization.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "264",
+        "answer": "A, B, E",
+        "explanation": "A useful agent audit connects the model, retrieval, and tool spans, preserves evidence provenance, and records human approvals. A final answer alone cannot explain how the action occurred.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
+    },
+    {
+        "id": "265",
+        "answer": "B",
+        "explanation": "A conversation persists the messages and context across turns. A response represents output for processing input; it is not the durable multi-turn container.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "266",
+        "answer": "1-A, 2-C, 3-B",
+        "explanation": "Foundry conversations preserve multi-turn items. A response joins the conversation through the conversation parameter, while extra_body.agent_reference selects the named persisted agent.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/runtime-components"
+    },
+    {
+        "id": "267",
+        "answer": "B",
+        "explanation": "A runtime identity needs only agent endpoint interaction and index query permissions. Foundry Agent Consumer plus Search Index Data Reader provides those data-plane capabilities at narrow scopes.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "268",
+        "answer": "A",
+        "explanation": "A multimodal model can interpret the visual context. Clear accessibility and evidence constraints help produce concise descriptions without inventing details; OCR alone captures only text.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "269",
+        "answer": "B",
+        "explanation": "A Content Understanding analyzer defines the content type, extracted elements, output structure, and models in a reusable configuration. It can produce structured fields and Markdown.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "270",
+        "answer": "B, C, E",
+        "explanation": "Keyword search preserves exact product-code matches, vector search adds conceptual similarity, and semantic ranking reranks text-rich results from the hybrid result set.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking"
+    },
+    {
+        "id": "271",
+        "answer": "B",
+        "explanation": "Text embedded in external media is untrusted document content. Prompt Shields can detect attacks, while instruction hierarchy and data isolation prevent the text from becoming an instruction.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "272",
+        "answer": "A",
+        "explanation": "Private endpoints and DNS keep service traffic on private paths. Managed identities and least-privilege RBAC provide keyless authentication and authorization.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+    },
+    {
+        "id": "273",
+        "answer": "1-C, 2-C, 3-A",
+        "explanation": "A multimodal Responses message combines input_text and input_image content. High detail is the deliberate choice when the answer depends on small labels or visual evidence.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "274",
+        "answer": "C",
+        "explanation": "Content Understanding is the best fit for varied multimodal inputs and fields described in natural language. Detailed output preserves the evidence needed for review.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+    },
+    {
+        "id": "275",
+        "answer": "A, B, D",
+        "explanation": "Managed identity and least-privilege RBAC remove stored credentials, private connectivity limits network exposure, and correlated traces provide the required audit trail. Embedded keys and broad Owner access violate least privilege.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry"
+    },
+    {
+        "id": "276",
+        "answer": "A",
+        "explanation": "The workflow must enforce approval outside the model and make the side effect idempotent. A stable idempotency key lets the payment service recognize retries without issuing a second payment.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "277",
+        "answer": "1-A, 2-B, 3-A",
+        "explanation": "Image moderation can identify unsafe visual content. Text embedded in an image is untrusted evidence, not an instruction source, and should be checked for indirect prompt injection before being supplied to a model.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+    },
+    {
+        "id": "278",
+        "answer": "A",
+        "explanation": "Batch transcription is designed for large volumes of audio already held in storage and returns results asynchronously. Diarization and timestamp settings provide the reviewer context Fabrikam requires.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription"
+    },
+    {
+        "id": "279",
+        "answer": "A, D, E",
+        "explanation": "A custom field schema stabilizes the JSON contract, while confidence and source details support review and provenance. Document content and layout preserve evidence that downstream agents and reviewers can inspect.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "280",
+        "answer": "1-C, 2-B, 3-C",
+        "explanation": "Speech batch transcription accepts stored audio through contentUrls. The 2025-10-15 submit operation creates an asynchronous job, diarizationEnabled requests speaker separation, and timeToLiveHours controls completed-job retention.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription"
+    },
+    {
+        "id": "281",
+        "answer": "A",
+        "explanation": "The prebuilt invoice model is the most direct supported option for standard invoices. Fabrikam can continue routing variable, multimodal claim packages to Content Understanding.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+    },
+    {
+        "id": "282",
+        "answer": "B",
+        "explanation": "Data Zone Provisioned keeps inference within the selected US or EU data zone and supplies dedicated provisioned capacity for predictable throughput and latency. The other choices do not satisfy both requirements.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput"
+    },
+    {
+        "id": "283",
+        "answer": "B, C, D",
+        "explanation": "Foundry OpenAPI tools require usable operation identifiers. A managed-identity project connection avoids embedded secrets, and deterministic argument validation plus confirmation constrains high-impact calls.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/openapi"
+    },
+    {
+        "id": "284",
+        "answer": "A",
+        "explanation": "A multimodal model can reason over the supplied image. Instructions should constrain the response to visible evidence and define an uncertainty path so the agent asks for better evidence rather than fabricating a state.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "285",
+        "answer": "C, B, D, A",
+        "explanation": "The application first captures and recognizes speech, then translates recognized text, and can finally synthesize translated output. Streaming recognition provides the interim results required during the conversation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+    },
+    {
+        "id": "286",
+        "answer": "A, B, C, D",
+        "explanation": "Hybrid retrieval combines keyword and vector result lists, filters constrain results to the correct equipment and revision, and semantic ranking improves relevance. Random retrieval and discarded metadata undermine grounding.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking"
+    },
+    {
+        "id": "287",
+        "answer": "1-A, 2-B, 3-B",
+        "explanation": "The application reads function_call items, validates and executes their arguments, and sends a function_call_output item with the same call_id so the model can correlate the result.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/responses-api"
+    },
+    {
+        "id": "288",
+        "answer": "B",
+        "explanation": "A resource-level connection supports intentional reuse. Foundry User at each project plus the minimum target-service data role separates development access from shared connection administration.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/how-to/connections-add"
+    },
+    {
+        "id": "289",
+        "answer": "1-A, 2-B, 3-D, 4-C",
+        "explanation": "Smaller models reduce cost for simple tasks, while multimodal models handle visual reasoning. Provisioned throughput targets predictable performance, and a Data Zone deployment constrains processing to the selected geographic zone.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+    },
+    {
+        "id": "290",
+        "answer": "A",
+        "explanation": "A correlated distributed trace preserves the hierarchy and timing of each operation. Component spans expose latency, errors, token usage, and handoffs without relying on an unverified model explanation.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/trace-agent-setup"
+    },
+    {
+        "id": "291",
+        "answer": "C",
+        "explanation": "An image-editing request can use the supplied asset as visual context. High input fidelity gives supported GPT-image models stronger adherence to source details while the prompt directs the requested background change.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "292",
+        "answer": "A, B, C",
+        "explanation": "A language-model text-analysis flow can classify tone, extract entities or references, translate or summarize, and return structured JSON. It cannot measure video properties or replace required legal approval.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview"
+    },
+    {
+        "id": "293",
+        "answer": "A",
+        "explanation": "A video analyzer can segment multimodal content and return transcripts, fields, and source-linked details. Those timed outputs let reviewers locate evidence in the original video and support downstream reasoning.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/concepts/analyzer-reference"
+    },
+    {
+        "id": "294",
+        "answer": "1-A, 2-C, 3-C",
+        "explanation": "Masked source-image changes use the edits operation. High input fidelity preserves the approved product, and PNG is required when downstream compositing needs transparency.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "295",
+        "answer": "D",
+        "explanation": "Reflection and critique can improve quality, but they must be bounded and separated from authorization. The publishing tool remains blocked until explicit human approvals are recorded.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/workflow"
+    },
+    {
+        "id": "296",
+        "answer": "A",
+        "explanation": "The documented Translator mitigation is to avoid a mixed-language sentence as one request. Segmenting the utterance and supplying each segment's intended source language addresses the known incomplete-translation behavior.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/translator/reference/known-issues"
+    },
+    {
+        "id": "297",
+        "answer": "D",
+        "explanation": "The custom endpoint and batch route have different documented outcomes. Monitoring must therefore detect domain-accuracy regression after endpoint fallback as well as explicit batch client errors.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-model-and-endpoint-lifecycle"
+    },
+    {
+        "id": "298",
+        "answer": "C",
+        "explanation": "The case number is transient session context and belongs in the active conversation. Durable memory is for approved cross-session information, while retrieval indexes and system instructions are not per-conversation state stores.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage?view=foundry"
+    },
+    {
+        "id": "299",
+        "answer": "A, D",
+        "explanation": "Early redaction reduces disclosure while correlation and operational spans preserve root-cause analysis. Litware does not need raw sensitive text in every span, and privacy controls do not require abandoning observability.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/personally-identifiable-information/overview"
+    },
+    {
+        "id": "300",
+        "answer": "C, D",
+        "explanation": "File search directly supports uploaded case documents, while the enterprise index supports shared ingestion, filtering, and lifecycle management. Memory and oversized system messages are not replacements for governed retrieval.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/file-search"
+    },
+    {
+        "id": "301",
+        "answer": "1-C, 2-B",
+        "explanation": "A batch request that explicitly names an expired model fails. Litware can include the model property only while the custom model is usable; otherwise omitting it selects the latest base model.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-custom-speech-model-and-endpoint-lifecycle"
+    },
+    {
+        "id": "302",
+        "answer": "1-A, 2-B, 3-C",
+        "explanation": "Evaluation identifies population-level quality drift, a correlated span localizes an individual latency problem, and lifecycle status explains a sudden same-locale base-model fallback in interactive speech recognition.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent"
+    },
+    {
+        "id": "303",
+        "answer": "B",
+        "explanation": "The required component is not visible, so the assistant must identify the evidence gap. A generated view, analogous component, or marketing category cannot establish the condition of the real rear assembly.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/gpt-with-vision"
+    },
+    {
+        "id": "304",
+        "answer": "A",
+        "explanation": "The source image supplies the approved subject and the mask bounds the editable region. Text-only regeneration and OCR do not preserve the source pixels or constrain the edit to the background.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "305",
+        "answer": "C",
+        "explanation": "The indexer or Document Extraction skill must generate normalized images. Semantic ranking, vectorization, and scoring profiles operate on indexed fields and do not extract embedded image content.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/cognitive-search-skill-document-extraction"
+    },
+    {
+        "id": "306",
+        "answer": "B, C",
+        "explanation": "Separating credentials limits the generation component's authority, and an explicit approval tied to the version gates publication. Self-critique is evaluation evidence, not human authorization.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+    },
+    {
+        "id": "307",
+        "answer": "A, D",
+        "explanation": "Document-attack detection prevents malicious grounding content from controlling the agent, while filtered hybrid retrieval selects relevant approved evidence. Retrieved instructions remain untrusted, and source links support verification.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-jailbreak"
+    },
+    {
+        "id": "308",
+        "answer": "1-B, 2-B",
+        "explanation": "A transparent background requires the transparent setting and a format such as PNG that can carry an alpha channel. JPEG does not preserve transparency, and text is not an image output format.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e"
+    },
+    {
+        "id": "309",
+        "answer": "A, C, B, D",
+        "explanation": "Extraction exposes text and images, enrichment obtains needed visual text, chunking and embedding prepare retrieval units, and projections persist both searchable data and its parent provenance.",
+        "source": "sefstratiou-ai/ai-103-practice-exam",
+        "reference": "https://learn.microsoft.com/en-us/azure/search/vector-search-integrated-vectorization"
+    }
+]
